@@ -145,6 +145,12 @@ Jan 3: after Longshan Temple, try Wang’s Broth or Yuan Fang Guabao in Huaxi St
 
 ## New Year in the air and Monday commute
 
-Taipei 101 fireworks start at midnight local time (01:00 in Korea); TR873 is scheduled to land later, and an airborne view depends on the approach and conditions. On Jan 4, after the 06:05 scheduled arrival in Cheongju, target the 06:54 train to Osong (07:13), then the 07:21 train to Suseo (08:03) if the eight-minute connection is workable. The 07:31 train to Suseo (08:26) gives more transfer time. For souvenirs, buy one small box of pineapple cakes and one small pack of nougat crackers.
+Taipei 101 fireworks start at midnight local time (01:00 in Korea); TR873 is scheduled to land later, and an airborne view depends on the approach and conditions. On Jan 4, after the 06:05 scheduled arrival in Cheongju, the booked trains are the 06:54 to Osong (07:13) and the 07:53 to Suseo (08:41). The 40-minute transfer leaves time for a 10:00 start. If the airport train is missed, take a taxi to Osong if it can reach the station around 07:40. For souvenirs, buy one small box of pineapple cakes and one small pack of nougat crackers.
 
-On Jan 3 after Bopiliao, shop at Uni-Prosperity Guilin (former Carrefour). Tourist VAT refunds require at least NT$2,000 in eligible same-day purchases at one designated shop. At TPE T1 after security, check the Level 4 public showers and bring a quick-dry towel. The 24-hour Zone D Plaza Premium lounge accepts Priority Pass; ask about shower availability and charges. In Korea, a direct bus to Central City at 08:15 arrives around 09:35, with a further taxi or subway ride to work; use the Osong–Suseo rail option for a 09:00 target.
+On Jan 3 after Bopiliao, shop at Uni-Prosperity Guilin (former Carrefour). Tourist VAT refunds require at least NT$2,000 in eligible same-day purchases at one designated shop. At TPE T1 after security, check the Level 4 public showers and bring a quick-dry towel. The 24-hour Zone D Plaza Premium lounge accepts Priority Pass; ask about shower availability and charges. In Korea, a direct bus to Central City at 08:15 arrives around 09:35, with a further taxi or subway ride to work; use the Osong–Suseo rail option for a 10:00 start.
+
+## Cheongju Airport bus vs. rail
+
+Including a subway ride in Seoul, budget KRW 17,750 for the 06:54 Mugunghwa and 07:53 KTX via Osong (work arrival 09:05–09:30), or KRW 15,550 for the 08:15 direct bus to Central City (work arrival 10:00–10:20). Rail costs KRW 2,200 more and leaves time before a 10:00 start.
+
+From Suseo, take the Suin–Bundang Line towards Wangsimni, change at Seolleung to Line 2 towards Samseong, and use Exit 3. Take a taxi if luggage or delays make it faster.
