@@ -168,7 +168,7 @@ const buildTripSummary = (post: PostEntry, tripExpenses: ReturnType<typeof build
 
 function buildTripExpenses(post: PostEntry) {
   return (post.data.expenses || [])
-    .filter(expense => expense.amount !== undefined || expense.krwAmount !== undefined)
+    .filter(expense => !expense.excludeFromTotal && (expense.amount !== undefined || expense.krwAmount !== undefined))
     .map((expense, index) => ({
       id: `expense-${index + 1}`,
       category: clipCategoryFromExpense(expense.category),

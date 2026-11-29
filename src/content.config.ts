@@ -61,6 +61,7 @@ const expenseSchema = z.object({
   date: z.string().optional(),
   amount: z.number().optional(),             // 현지 통화 기준 총액
   currency: z.string().optional(),           // 예: KRW, JPY, THB, SGD
+  excludeFromTotal: z.boolean().optional(),
   krwAmount: z.number().optional(),          // 원화 환산액을 별도로 기록하고 싶을 때
   quantity: z.number().optional(),           // 예: 2
   unit: z.string().optional(),               // 예: 박, 명, 회, 구간

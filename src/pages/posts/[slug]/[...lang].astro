@@ -217,6 +217,7 @@ const getExpenseAmountText = (expense: typeof expenses[number]) => {
 };
 const expenseTotals = Array.from(
   expenses.reduce((totals, expense) => {
+    if (expense.excludeFromTotal) return totals;
     if (expense.amount !== undefined && expense.currency) {
       totals.set(expense.currency, (totals.get(expense.currency) || 0) + expense.amount);
     }
