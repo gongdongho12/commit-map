@@ -76,6 +76,24 @@ locations:
   "완자푸 구이린점 · 옛 까르푸":
     name: "Uni-Prosperity Guilin · former Carrefour"
     note: "No. 1 Guilin Road. Small packs of Darlie toothpaste, scallion nougat crackers and pineapple cakes; ask about Solist stock and tourist VAT refunds."
+  "청주국제공항 · 국제선 도착":
+    name: "Cheongju Airport · international arrivals"
+    note: "ZE782 scheduled to land at 06:05. Walk to the rail station if outside arrivals around 06:40; otherwise check a taxi ETA to Osong. Terminal-area pin."
+  "청주공항역 · 06:54 무궁화":
+    name: "Cheongju Airport Station · 06:54 Mugunghwa"
+    note: "Booked: 06:54 Mugunghwa to Osong, scheduled arrival 07:13. The station is outside the airport terminal."
+  "오송역 · 07:53 수서행 KTX":
+    name: "Osong · 07:53 KTX to Suseo"
+    note: "Arrival 07:13, then 40 minutes to change to the booked 07:53 KTX. KRW 16,200 paid for both trains."
+  "수서역 · 08:41 도착":
+    name: "Suseo · 08:41 arrival"
+    note: "Follow signs for the Suin–Bundang Line towards Wangsimni and get off at Seolleung. Check taxi ETA if delayed or carrying heavy luggage."
+  "선릉역 · 2호선 환승":
+    name: "Seolleung · change to Line 2"
+    note: "Change from the Suin–Bundang Line to Line 2 towards Samseong and Jamsil. Samseong is one stop away."
+  "삼성역 · 3번 출구":
+    name: "Samseong · Exit 3"
+    note: "Walk to the office from Exit 3. Estimated arrival 09:05–09:30 for a 10:00 start. Link shows the walk to EG Building."
 expenses:
   "스쿠트 TR873 출국편":
     title: "Scoot TR873 outbound"

@@ -267,6 +267,54 @@ locations:
     visitDate: "1/3"
     link: "https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/A1"
     note: "鄭州路8號, 공항 MRT A1. 21:30∼22:00 사이 출발 목표. TRA·고속철도역과 승강장 위치가 달라 도보 이동 시간 별도"
+  - name: "청주국제공항 · 국제선 도착"
+    lat: 36.722
+    lng: 127.495
+    type: airport
+    order: 22
+    visitDate: "1/4"
+    link: "https://www.google.com/maps/search/?api=1&query=%EC%B2%AD%EC%A3%BC%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD"
+    note: "ZE782 06:05 착륙 예정. 06:40 전후 입국장을 나오면 청주공항역까지 도보. 늦으면 오송역 택시 도착 예상 시각 확인. 핀은 여객터미널 일대."
+  - name: "청주공항역 · 06:54 무궁화"
+    lat: 36.721644
+    lng: 127.489648
+    type: transport
+    order: 23
+    visitDate: "1/4"
+    link: "https://www.google.com/maps/search/?api=1&query=%EC%B2%AD%EC%A3%BC%EA%B3%B5%ED%95%AD%EC%97%AD"
+    note: "06:54 오송 방면 무궁화호 예약 완료. 오송 07:13 도착 예정. 공항 터미널 밖 철도역."
+  - name: "오송역 · 07:53 수서행 KTX"
+    lat: 36.620792
+    lng: 127.3278
+    type: transport
+    order: 24
+    visitDate: "1/4"
+    link: "https://www.google.com/maps/search/?api=1&query=%EC%98%A4%EC%86%A1%EC%97%AD"
+    note: "무궁화 07:13 도착 예정. 40분 환승 후 07:53 수서행 KTX 탑승. 두 열차 결제 합계 16,200원."
+  - name: "수서역 · 08:41 도착"
+    lat: 37.48766
+    lng: 127.10115
+    type: transport
+    order: 25
+    visitDate: "1/4"
+    link: "https://www.google.com/maps/search/?api=1&query=%EC%88%98%EC%84%9C%EC%97%AD"
+    note: "고속철도 하차 후 수인분당선 왕십리 방면으로 환승, 선릉 하차. 짐이나 지연이 있으면 택시 도착 예상 시각과 비교."
+  - name: "선릉역 · 2호선 환승"
+    lat: 37.50445
+    lng: 127.04899
+    type: transport
+    order: 26
+    visitDate: "1/4"
+    link: "https://www.google.com/maps/search/?api=1&query=%EC%84%A0%EB%A6%89%EC%97%AD"
+    note: "수인분당선에서 2호선 삼성·잠실 방면으로 환승. 삼성역까지 한 정거장."
+  - name: "삼성역 · 3번 출구"
+    lat: 37.508744
+    lng: 127.063519
+    type: transport
+    order: 27
+    visitDate: "1/4"
+    link: "https://www.google.com/maps/dir/?api=1&origin=%EC%82%BC%EC%84%B1%EC%97%AD+3%EB%B2%88+%EC%B6%9C%EA%B5%AC&destination=%EC%84%9C%EC%9A%B8+%EA%B0%95%EB%82%A8%EA%B5%AC+%ED%85%8C%ED%97%A4%EB%9E%80%EB%A1%9C98%EA%B8%B8+11&travelmode=walking"
+    note: "3번 출구에서 회사까지 도보. 09:05–09:30 도착 예상, 10:00 출근 기준. 링크는 출구에서 이지빌딩까지 도보 경로."
 tags: ["타이베이", "신년", "2027", "3박", "근교투어", "재방문추첨", "야시장"]
 excerpt: "1/1 예류·스펀·지우펀 투어, 1/2 타이베이 101과 라오허 야시장, 1/3 용산사·시먼딩과 심야 귀국 동선."
 ---
@@ -354,7 +402,6 @@ timeline
 **회사 위치는 삼성역 인근 이지빌딩으로 잡았다.** 수서 **08:41** 도착 후 고속철도 승강장에서 **수인분당선** 안내를 따라간다. **왕십리·청량리 방면 → 선릉역 → 2호선 삼성·잠실 방면으로 한 정거장 → 삼성역 3번 출구** 순서다. 역내 이동과 환승을 포함해 **09:05–09:30 회사 도착**을 예상한다. 성인 교통카드 기본운임 **1,550원** 기준이다. [회사 건물 위치](https://drawingcorp.co.kr/building/532) · [서울 지하철 운임](https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200021)
 
 - **짐이 많거나 열차가 지연되면** 수서역 택시 승강장에서 배차 대기를 포함한 도착 예상 시각을 확인한다. 지하철보다 도착이 빠르면 택시로 바로 간다.
-- **버스는 대안**으로 둔다. 수서역 1번 출구 쪽 **333번**은 삼성역으로 가지만 우회 구간이 있어, 정류장 도착 시각과 도로 상황이 좋을 때만 고른다. [333번 정류장 경로](https://setec.or.kr/front/traffic/trafficInfo.do)
 
 ### 청주공항 직행버스와 KTX 비용 비교
 
