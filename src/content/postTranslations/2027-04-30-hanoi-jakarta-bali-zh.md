@@ -196,3 +196,13 @@ VN635如果00:40到达，经过入境、行李和乘车，**02:00～03:00左右�
 | 巴厘岛回国当天拥堵 | 省略最后的海滩散步，提早前往机场 | VN640的办理手续·登机 |
 
 接下来的顺序是**确认国际航班的实际时间和联程出票条件 → 确保CGK～DPS国内航班 → 可凌晨入住的雅加达住宿 → 巴厘岛·河内住宿**。酒店、国内航班、交通和餐费，拿到金额后再加入费用表。
+
+## 预订顺序与机场接送
+
+先确定CGK–DPS国内航班，再锁定酒店日期。核对出发机场、航站楼、当地时间和含托运行李总价。若选中午12点航班，计划08:00至09:00离开雅加达酒店；14点航班则10:00至11:00出发，预留道路1至2小时和机场2小时。
+
+5月1日起的雅加达客房需确认会保留至5月2日凌晨，并保存前台答复与司机联系方式。河内两次接送均指定国际航站楼**T2**。国际值机柜台在2026年10月调整过，柜台号以当日指示为准。[越航T2公告](https://www.vietnamairlines.com/in/en/vietnam-airlines/press-room/news/2026/Update-International-Check-in-Counter-Locations-at-Terminal-2-Noi-Bai-Airport)
+
+从5月2日抵达雅加达前三天起准备**All Indonesia入境申报**。备好航班、第一晚酒店地址与回程行程，保存二维码，另行核实签证和入境资格。[移民局申报说明](https://batam.imigrasi.go.id/berita/2025/09/penumpang-yang-tiba-di-tiga-bandara-internasional-dan-pelabuhan-di-batam-wajib-deklarasi-kedatangan-melalui-aplikasi-all-indonesia)
+
+5月8日在DPS确认VN640与VN408登机牌，以及行李牌最终目的地**ICN**。到SGN后先确认转机安检与下一登机口再用餐。若行李只托运到SGN，请工作人员说明入境、取行李与重新办理手续的路线。[越航联运行李说明](https://www.vietnamairlines.com/jp/en/help-desk/common-topics/Baggage/support-baggage-for-connecting-flights)

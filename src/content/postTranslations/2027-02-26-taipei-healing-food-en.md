@@ -20,7 +20,7 @@ expenses:
     title: "Wonderwall Ximending, 3 nights"
     unit: " nights"
     linkedLocation: "Wonderwall Ximending"
-    note: "Traveler-specified check-in 2/26 to check-out 3/1. Amount not shared. The room for the early morning of 2/26 is not included in this booking"
+    note: "Updated Agoda details need checking. Existing room dates are provisional, including early-morning access."
 locations:
   "Twin Star Inn · 첫 새벽 수면 후보":
     name: "Twin Star Inn · first-morning sleep candidate"
@@ -55,16 +55,16 @@ PRIVIA ticket issued. Mar 2, Taoyuan 02:35 → Cheongju 06:05. 15 kg baggage inc
 
 The IT603 ticket is issued through AliExpress. The Agoda reservation has been updated; revised hotel dates and charges still need to be matched against the new confirmation.
 
-**The three nights at Wonderwall Ximending, 2/26 to 3/1, are the traveler's chosen itinerary.** A separate room is needed right after arriving in the early morning of 2/26. For the first morning, an extra sleeping room is recommended, and during the day you only visit nearby eateries. Rather than spending more time on 101 and Dihua Street as in the New Year trip, focus on **one day in Beitou and meals and rest near the hotel**.
+**The existing plan lists Wonderwall Ximending for Feb 26–Mar 1. Match these dates against the updated Agoda booking.** Early-morning room access still needs confirmation. For the first morning, an extra sleeping room is recommended, and during the day you only visit nearby eateries. Rather than spending more time on 101 and Dihua Street as in the New Year trip, focus on **one day in Beitou and meals and rest near the hotel**.
 
-**Checked as of 2026-10-03.** Restaurant and hot spring visits are recommendations and not booked, and the times are planning values with some buffer. All local times are Taiwan time.
+**Flights confirmed against issued tickets dated Aug 20, 2026.** Restaurant and hot spring visits are recommendations and not booked, and the times are planning values with some buffer. All local times are Taiwan time.
 
 ## Itinerary Summary
 
 | Date | Route | Rest |
 |---|---|---|
 | Thu 2/25 night | Head to Incheon Airport | Prepare for the departure after midnight on 2/26 |
-| Fri 2/26 | IT603 arrival → separate sleeping room → lunch → Wonderwall check-in → Ximending | First-morning sleep + nap after check-in |
+| Fri 2/26 | IT603 arrival → sleep when the booked room is available → Ximending meals and walk | Sleep timing depends on confirmed room access |
 | Sat 2/27 | Xinbeitou park, cafe and hot spring → Ximending | One far outing area per day |
 | Sun 2/28 | Jin Feng → Yongkang Street → hotel rest → Fu Hong | Keep 2+ hours free in the afternoon |
 | Mon 3/1 | Check out and store luggage → Zhongshan and Chifeng Street → pick up luggage → airport | An evening break with either a cafe or a massage |
@@ -75,7 +75,7 @@ The IT603 ticket is issued through AliExpress. The Agoda reservation has been up
 ```mermaid
 timeline
   title Taipei eats and rest
-  2/26 : IT603 early morning arrival : Separate sleep : Wonderwall check in : Ximending meal
+  2/26 : IT603 early arrival : Sleep when room is available : Ximending meals
   2/27 : Beitou hot spring and cafe : Return to hotel
   2/28 : Jin Feng and Yongkang Street : Nap : Fu Hong beef noodles
   3/1 : Zhongshan stroll : Pick up luggage : Night airport transfer
@@ -84,7 +84,7 @@ timeline
 
 ## Flights and Hotel Dates
 
-The [IT603 public timetable](https://www.flight.info/IT603) is **2/26 00:30 Incheon departure → 02:15 Taipei arrival**. Go to the airport on the **night of 2/25**. [ZE782](https://www.flight.info/ZE782) is planned as **3/2 02:35 departure → 06:05 Cheongju arrival**; change notices on the actual ticket take priority.
+The [IT603 issued ticket itinerary](https://www.flight.info/IT603) is **2/26 00:30 Incheon departure → 02:15 Taipei arrival**. Go to the airport on the **night of 2/25**. [ZE782](https://www.flight.info/ZE782) is booked for **3/2 02:35 departure → 06:05 Cheongju arrival**; change notices on the actual ticket take priority.
 
 | Item | Dates | Status |
 |---|---|---|
@@ -146,7 +146,7 @@ Check out in the morning and store luggage → 11:30 to 14:00 lunch and cafe at 
 
 Under the per-trip registration principle in the [official rules](https://5000.taiwan.net.tw/campaign_rules_en.html), **register separately for the 2/26 arrival between 2026/11/28 and 2027/2/19**. Do not reuse the New Year trip's application. The e-Gate registered in Kaohsiung and the lottery are separate, and **you can collect twice only if both trips win**. Also check for budget exhaustion and rule changes.
 
-If you win, follow the procedure of verification within 24 hours of entry and collection within 24 hours after verification. For detailed conditions and the TWAC link, also see the [revisit notes in the New Year trip](/posts/2026-12-31-taipei-new-year/en/#revisit-lottery--first-application). Plan the food and lodging budget so it works even without the benefit.
+If you win, follow the procedure of verification within 24 hours of entry and collection within 24 hours after verification. For detailed conditions and the TWAC link, also see the [revisit notes in the New Year trip](/posts/2026-12-31-taipei-new-year/en/). Plan the food and lodging budget so it works even without the benefit.
 
 ## Flexibility Range
 
@@ -155,4 +155,16 @@ If you win, follow the procedure of verification within 24 hours of entry and co
 - **Rain, fatigue or restaurant queues:** Cut one walk that day. Do not wait at two famous shops in a row.
 - **If luggage storage is not available on the last day:** Check the operating hours of station lockers and staffed storage, and set the luggage pickup route first. Keep the airport departure time.
 
-Wonderwall's price, the extra first-morning room, airfare, and hot spring and massage costs are either not shared or not booked yet, so they are not included in the cost total.
+Confirmed return fare is KRW 128,670 including the ticketing fee. Outbound fare and the updated Agoda hotel charge still need confirmation.
+
+## Arrival and departure connections
+
+The Feb 26 arrival is before the airport MRT begins service. The published A12 first train is 05:58. With an early-morning room secured, use an airport taxi or a booked car. For bus 1819, confirm the next departure at T1 B1 and the onward connection to the hotel. If waiting for the first train, shift the early-morning sleep plan to match the later city arrival. [A12 official timetable](https://www.tymetro.com.tw/tymetro-new/tw/_pages/travel-guide/timetable-A12)
+
+Match the updated Agoda confirmation against the final hotel dates, early-morning room access, arrival instructions, cancellation deadline and paid amount. If early access is unavailable, rest in the airport public area, store luggage after reaching town and sleep after regular check-in. The 04:45 room arrival in the itinerary is conditional.
+
+At the return airport, check the ZE782 counter opening time, register passport details, check the included 15 kg baggage, then pass security and immigration. The January Korean train bookings belong to the January trip; March 2 onward transport still needs arranging.
+
+## Beitou walk and a concrete bath option
+
+Walk from Xinbeitou Station through Beitou Park and past the library, then choose either the Hot Spring Museum or Thermal Valley before lunch. Grand View Resort Beitou is a public-bath candidate. Its gender-separated nude bath has a four-hour single-entry limit and accepts walk-ins only, with a waiting list above 30 guests. Aim for 13:00–14:30 and allow a separate uphill vehicle transfer from the park. Check the 2027 admission price before visiting. Private rooms require at least two guests, accept reservations one month ahead and cannot be used by a solo guest. [Public bath](https://www.gvrb.com.tw/en/service/%E9%9C%B2%E5%A4%A9%E9%A2%A8%E5%91%82/) · [Private bath booking policy](https://www.tablecheck.com/en/grand-view-resort-beitou-hot-sport/reserve/landing)

@@ -87,6 +87,9 @@ Grouping the hotels around **Bai Chay in Ha Long and around Hoan Kiem or east of
 
 ## Thu 5/13 · From Hai Phong to Ha Long, a Rest Day
 
+For the published May 13 departure at 07:15, use **04:15 at Incheon as a planning target**. If the first train or bus cannot reach the airport then, compare an airport-area stay on May 12 with a prebooked car. Neither is booked; recalculate from the confirmed flight time.
+
+
 | Planned time | Activity | Flexibility |
 |---|---|---|
 | 09:55-11:30 | Land at Hai Phong, immigration, baggage claim | A planning buffer based on the published arrival time. If delayed, push back what follows in order |
@@ -158,3 +161,19 @@ The city-to-airport leg has a **60-90 minute planning buffer**, including traffi
 No payment amounts for flights, hotels or cruises have been shared so far, so **no cost total has been made**. The hotels are also not recorded as confirmed bookings yet.
 
 Making the next decisions will firm up the itinerary. First decide whether to keep **1 night in a Ha Long hotel + 2 nights in Hanoi** or change to **1 night in a Ha Long hotel + 1 night on an overnight cruise + 1 night in Hanoi**. If you choose the base plan, confirm the 5/14 morning cruise operation, luggage storage and the vehicle connection to Hanoi after 13:30 together. Then compare hotel totals, breakfast, cancellation terms, and the inclusions for airport pickup and the cruise. Apart from booking deadlines, the schedule above gives target times for arranging the itinerary.
+
+## Connect the cruise, luggage and Hanoi transfer
+
+Book the base route as **Ha Long hotel on May 13 → morning cruise on May 14 → retrieve luggage at the same hotel → Hanoi**. Obtain the pickup hotel, actual departure port, meeting point and return-to-hotel time together. Ha Long International Port and Tuan Chau are different ports; send the driver the voucher's meeting address. [Operator's Tuan Chau meeting information](https://www.indochinasails.com/en/tour/ha-long-indochine-premium-1-night.html)
+
+Set the Hanoi vehicle time from **arrival back at the hotel with luggage**, not the boat's docking time. If hotel return is after 13:00, move the planned 13:30 vehicle later and shorten the May 14 lake walk. For a direct pier pickup, first confirm where full-size luggage can be stored during the cruise.
+
+| Option | Executable route | Accommodation |
+|---|---|---|
+| Four-hour morning cruise secured | Pickup around 07:00 → noon docking → hotel luggage and lunch → Hanoi vehicle after 13:30 | Keep Hanoi May 14–16, two nights |
+| Six-to-eight-hour cruise | Breakfast → cruise → retrieve bags → evening transfer | Inform Hanoi hotel of late arrival; move the lake walk to May 15 |
+| Sailing cancelled | Hotel breakfast and rest → retrieve bags → earlier Hanoi transfer if available → cafe after check-in | No extra Ha Long night in the base plan; check sailing, refund and vehicle changes before leaving for the pier |
+
+For an overnight cruise, change bookings to **May 13 Ha Long hotel, May 14 on board, May 15 Hanoi hotel** first. May 15 then contains disembarkation, road transfer and dinner; choose only two food stops on May 16 morning. Keep the chosen product's cancellation terms on the voucher. [Operator cancellation terms](https://www.indochinasails.com/en/term-condition.html)
+
+For the May 16 flight, book the driver to **Noi Bai T2 International Departures** and keep the 20:00–20:15 airport arrival target. [Vietjet T2 guidance](https://www.vietjetair.com/en/pages/important-notice-for-passengers-departing-from-terminal-2---noi-bai-international-airport-1746865866800)

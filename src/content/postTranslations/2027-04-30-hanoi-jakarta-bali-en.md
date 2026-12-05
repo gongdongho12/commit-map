@@ -195,3 +195,13 @@ Check **whether baggage is checked through to Incheon from Bali and whether the 
 | Congestion on the day of leaving Bali | Skip the last beach walk, leave early for the airport | VN640 check-in and boarding |
 
 The next order is **confirm actual international flight times and connected-ticket conditions → secure the CGK–DPS domestic flight → a Jakarta hotel that allows early-morning check-in → the Bali and Hanoi hotels.** When amounts for hotels, the domestic flight, transport and meals are received, add them to the expense table.
+
+## Booking dependencies and airport transfers
+
+Confirm the CGK–DPS domestic flight before locking hotel dates. Compare the actual airport and terminal, local departure time and total with checked baggage. For a proposed noon departure, plan to leave the Jakarta hotel around 08:00–09:00; for 14:00, around 10:00–11:00. These planning windows allow 1–2 hours on the road and 2 hours at the airport.
+
+For the Jakarta room booked from May 1, save written confirmation that it will be held for arrival in the early hours of May 2, with reception and driver contact details. For both Hanoi transfers, set the destination to **HAN Terminal 2, International Arrivals/Departures** as appropriate. Follow the day's counter signs because the international counter layout changed in October 2026. [Vietnam Airlines T2 notice](https://www.vietnamairlines.com/in/en/vietnam-airlines/press-room/news/2026/Update-International-Check-in-Counter-Locations-at-Terminal-2-Noi-Bai-Airport)
+
+Prepare the **All Indonesia arrival declaration from three days before the May 2 arrival in Jakarta**. Have the flight, first hotel address and return itinerary ready, and save the QR. Check visa and entry eligibility separately. [Immigration declaration guidance](https://batam.imigrasi.go.id/berita/2025/09/penumpang-yang-tiba-di-tiga-bandara-internasional-dan-pelabuhan-di-batam-wajib-deklarasi-kedatangan-melalui-aplikasi-all-indonesia)
+
+At DPS on May 8, verify both VN640/VN408 boarding passes and **ICN on the baggage tag**. Confirm that the booking qualifies for the airline's connecting baggage service. At SGN, check transfer security and the next gate before eating. If the bag is tagged only to SGN, ask staff for immigration, baggage retrieval and re-check instructions. [Vietnam Airlines baggage connection guidance](https://www.vietnamairlines.com/jp/en/help-desk/common-topics/Baggage/support-baggage-for-connecting-flights)

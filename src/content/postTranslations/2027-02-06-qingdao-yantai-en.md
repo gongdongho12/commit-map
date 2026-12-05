@@ -205,6 +205,8 @@ In 2026, a new-year folk culture temple fair opened on the first day of the firs
 
 The arrival day is the night of the first day, so a New Year's Eve bell ringing cannot be added, and on the return day 2/10, the fifth day, a morning event is hard to fit because of the 09:00 flight. So **the 2/7 daytime experience** is the center of the Lunar New Year plan.
 
+Make the old-town outing one loop: **Tianhou Temple → lunch → Zhanqiao → car back to the hotel**. Check the wind and pedestrian conditions before choosing the pier walk after lunch. If luggage remains at Fuxin, set the return car route as **Fuxin luggage collection → Mövenpick** to combine both hotel stops. If check-in slips past 16:00, eat dinner near the hotel.
+
 ## 2/8 Mon · A Relaxed Day at May Fourth Square and Downtown
 
 | Target time | Activity |
@@ -301,13 +303,21 @@ To use the subway from downtown Mövenpick, compare the route of **about a 15-mi
 
 For Lunar New Year meals, the default is **warm dumplings or noodles along the day's route, or the hotel restaurant**. Rather than seeking out famous restaurants and traveling back and forth to another district, eat in the old town on the day you see Tianhou Temple and Zhanqiao Pier, and around May Fourth Square and the Sailing Center on the day you see the coast. If the wait at a restaurant exceeds 30 minutes, switch to a nearby open one, and check holiday closures and surcharges before ordering.
 
-## Order of Booking and Event Checks
+## Confirming Lunar New Year Bookings
 
-1. **First hotel:** Check Fuxin Hotel's 2/6 to 2/7 room, early-morning check-in and late-night bus terminus operation together.
-2. **Accor hotels:** Confirm with the hotel that Platinum breakfast applies for downtown Mövenpick C7G9 on 2/7 to 2/9, and compare ALL-eligible rates, cancellation terms and totals together with Pullman on 2/9 to 2/10. Record accommodation costs after receiving the actual booking amounts.
-3. **Lunar New Year experience:** Once the 2027 Tianhou Temple operation and temple fair notice is out, confirm the 2/7 daytime experience and the entry and booking conditions.
-4. **1/26:** On 12306, check that sales have opened and seats for the 2/9 `青岛 → 烟台` direct train. Register passport information in advance.
-5. **Just before departure:** Check the late-night bus after QW902 arrival, Lunar New Year business hours and weather, and adjust the first-day travel and outdoor walks.
-6. **2/9:** Confirm the next day's airport car at Pullman.
+**All travel days, Feb 6–10, fall within China's Feb 5–13 Lunar New Year holiday.** Secure the hotels and transport first, then add the temple event and meals once opening notices are available. The holiday dates are confirmed; the 2027 temple fair and individual restaurant holiday hours remain unconfirmed. [State Council holiday notice](https://www.forestry.gov.cn/lyj/1/szxx/20261105/695102.html)
+
+| When | Action | Effect on the route |
+|---|---|---|
+| Before hotel booking | Confirm Fuxin will hold the room for the early Feb 7 arrival; check Mövenpick and Pullman cancellation terms | The confirmations must connect one night from Feb 6, two nights from Feb 7 and one night from Feb 9 |
+| Before rail sales open | Register the passenger, verify the passport and check payment on 12306 | Match the passport name and number. If verification fails, check photo review or staffed-counter verification |
+| Jan 26, when sales open | Choose Feb 9 stations, train and seat, then confirm ticket issuance after payment | Prefer 青岛→烟台. Recalculate hotel departure and car transfers for 青岛北 or 烟台南 |
+| Once event notices appear | Confirm Tianhou Temple opening, admission and activities for Feb 7 | Keep the 12:15 visit if open; use Zhanqiao and Zhongshan Road if closed |
+| Two or three days before departure | Reconfirm late arrival with the first hotel and that day's airport bus service | If the bus has ended, take a taxi to the same hotel. Save the Chinese address offline |
+| At Pullman check-in on Feb 9 | Request a 05:30 car to airport T2 and early checkout | Confirm the total fare, payment and pickup point; ask about an early breakfast or packed meal |
+
+12306 instructs passengers to enter and board with the identity document used to book. On Feb 9, carry the original passport and saved train details; ask a staffed lane for help if passport scanning fails. Complete identity verification before sale day. [12306 e-ticket guidance](https://www.12306.cn/en/faq.html?item=1) · [Beijing foreign passport verification guide](https://wb.beijing.gov.cn/home/index/wsjx/202401/t20240115_3535596.html)
+
+Ask the hotel to confirm one lunch and dinner option in each day's area: 太平路·中山路 on Feb 7, 五四广场 and the hotel area on Feb 8, and Pullman·朝阳街 on Feb 9. Choose warm dumplings, noodles or rice. If a shop is closed, eat at an open place or hotel restaurant in that area before continuing. Add individual shops and amounts after confirmation.
 
 The map shows the locations of the main places and the visiting order, and does not show actual bus or train routes or every route back to the hotel. Airport coordinates refer to OurAirports' [Qingdao Jiaodong](https://ourairports.com/airports/ZSQD/) and [Yantai Penglai](https://ourairports.com/airports/ZSYT/), stations to [Qingdao Station](https://mapcarta.com/16209672) and [Yantai Station](https://mapcarta.com/W326649325), and the square to [May Fourth Square location data](https://commons.wikimedia.org/wiki/Category:May_Fourth_Square). Stations and the square are approximate locations, so specify the entrance in a map app for the actual drop-off.

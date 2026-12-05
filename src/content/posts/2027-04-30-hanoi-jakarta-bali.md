@@ -269,3 +269,17 @@ VN635가 00:40 도착하면 입국·짐·차량 이동 뒤 **02:00∼03:00경 �
 | 발리 귀국일 정체 | 마지막 해변 산책 생략, 공항 조기 출발 | VN640 수속·탑승 |
 
 다음 순서는 **국제선 실제 시각·연결 발권 조건 확인 → CGK∼DPS 국내선 확보 → 새벽 입실 가능한 자카르타 숙소 → 발리·하노이 숙소**다. 호텔·국내선·이동·식비는 금액을 받으면 비용표에 추가한다.
+
+## 예약을 묶는 기준과 공항 이동
+
+| 먼저 확정할 항목 | 예약서에서 볼 내용 | 일정에 적용할 내용 |
+|---|---|---|
+| CGK → DPS 국내선 | 출발 공항·터미널, 현지 시각, 위탁수하물 포함 총액 | 5/3 12시 출발을 고르면 호텔 08∼09시 출발을 계획하고, 14시 출발이면 10∼11시로 조정. 도로 이동 1∼2시간과 공항 체류 2시간을 확보 |
+| 5/1 자카르타 숙박 | 5/2 새벽 도착까지 객실 유지, 프런트 수용, 픽업 기사 연락 방법 | 호텔에 항공편과 실제 도착일을 함께 전달하고 늦은 입실 답변을 저장 |
+| 하노이 입출국 차량 | HAN 국제선 T2, 실제 호텔 주소, 통행료·심야 대기료 | 4/30 입국과 5/1 출국 모두 T2로 지정. 예약 차량은 항공편 지연 시 기다리는 조건 확인 |
+
+하노이 국제선은 T2를 사용한다. 출국 차량 목적지를 노이바이 공항 이름만 입력하지 말고 **Terminal 2, International Departures**로 지정한다. 2026년 10월 국제선 체크인 카운터 배치가 바뀌었으므로 카운터 번호는 탑승 당일 안내를 따른다. [베트남항공 T2 카운터 안내](https://www.vietnamairlines.com/in/en/vietnam-airlines/press-room/news/2026/Update-International-Check-in-Counter-Locations-at-Terminal-2-Noi-Bai-Airport)
+
+자카르타에서 인도네시아에 입국하므로 **5/2 도착 기준 3일 전부터 All Indonesia 입국 신고**를 준비한다. 항공편, 자카르타 첫 숙소 주소와 귀국 여정을 준비하고 발급 QR을 휴대폰에 저장한다. 이 신고와 입국 자격·비자는 각각 확인한다. [인도네시아 이민청 신고 안내](https://batam.imigrasi.go.id/berita/2025/09/penumpang-yang-tiba-di-tiga-bandara-internasional-dan-pelabuhan-di-batam-wajib-deklarasi-kedatangan-melalui-aplikasi-all-indonesia)
+
+5/8 DPS 수속에서는 **VN640·VN408 두 탑승권과 수하물표의 최종 목적지 ICN**을 확인한다. 베트남항공은 연결편 수하물 지원을 안내하지만 적용 항공편과 발권 조건을 먼저 확인해야 한다. 연결이 확인되면 SGN에서 환승 표지를 따라 보안검색·탑승구를 확인한 뒤 식사한다. 짐이 SGN까지만 붙으면 직원에게 입국·짐 회수·재수속 동선을 확인한다. [베트남항공 연결 수하물 안내](https://www.vietnamairlines.com/jp/en/help-desk/common-topics/Baggage/support-baggage-for-connecting-flights)

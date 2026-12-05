@@ -11,7 +11,7 @@ flights:
 
   ZE782:
     airline: "Eastar Jet"
-    note: "Flight chosen by the traveler. Refer to the winter published schedule of 02:35 → 06:05. Head to the airport on the night of 1/3; arrival in Cheongju is on the morning of 1/4"
+    note: "Confirmed return booking, KRW 172,800 paid. Winter timetable 02:35 → 06:05; go to the airport on Jan 3 night."
 locations:
   "타오위안 국제공항 T1":
     name: "Taoyuan Airport Terminal 1"
@@ -147,7 +147,7 @@ expenses:
 - Jan 1 tour | Look for the red R Day Tour flag. Yehliu → Shifen Old Street → Shifen Waterfall → Jiufen, subject to the guide’s route. Scheduled end 20:40. York check-in closes at 23:00.
 - Jan 2 | Red Line from Taipei Main Station to Taipei 101/World Trade Center → Xinyi → Songshan Ciyou Temple and Raohe Night Market.
 - Jan 3 | Leave luggage at York after checkout → Blue Line to Longshan Temple → Bopiliao → walk to Ximending → collect luggage → take Airport MRT from A1 around 21:30–22:00.
-- Jan 4 | ZE782 Taoyuan 02:35 → Cheongju 06:05, published schedule; booking pending verification.
+- Jan 4 | ZE782 Taoyuan 02:35 → Cheongju 06:05, published schedule; booked and paid.
 
 CU: KRW 53,049. York: USD 83.26. TR873: KRW 128,054. Tour: KRW 8,615. The overlapping, refundable Twin Star Inn reservation cost KRW 352,821. Longshan Inn showed no rooms for Jan 1–3.
 
@@ -157,7 +157,7 @@ I won the repeat visitor draw for this trip. Before departure, save the winner e
 
 ## Budget and net spending
 
-The outbound flight, hotels, tour and two booked trains in Korea come to about KRW 489,743, including the converted hotel price. The return flight ZE782 cost KRW 172,800. Check the EasyCard balance after collecting the NT$5,000 prize. The return Airport MRT fare is NT$160.
+The outbound and return flights, hotels, tour and two booked trains in Korea come to about KRW 489,743, including the converted hotel price. The return flight ZE782 cost KRW 172,800. Check the EasyCard balance after collecting the NT$5,000 prize. The return Airport MRT fare is NT$160.
 
 ## Food neighborhoods and a social night out
 

@@ -196,3 +196,13 @@ VN635が00:40に到着すると、入国・荷物・車での移動のあと**02
 | バリの帰国日の渋滞 | 最後のビーチ散歩は省略、空港へ早めに出発 | VN640の手続き・搭乗 |
 
 次の順序は**国際線の実際の時刻・接続発券の条件を確認 → CGK〜DPSの国内線を確保 → 未明に入室できるジャカルタの宿 → バリ・ハノイの宿**です。ホテル・国内線・移動・食費は、金額が分かったら費用表に追加します。
+
+## 予約の順序と空港移動
+
+CGK–DPS国内線を確定してからホテル日程を決める。出発空港・ターミナル、現地時刻、受託手荷物込み総額を比較する。正午出発ならジャカルタのホテルを08:00〜09:00、14時出発なら10:00〜11:00に出る計画。道路移動1〜2時間と空港2時間を見込んだ目安である。
+
+5/1からのジャカルタ客室は5/2未明到着まで確保されること、フロント対応と送迎連絡先を確認し、回答を保存する。ハノイ往復の車は国際線**T2**を指定する。2026年10月に国際線カウンター配置が変更されたため当日の表示に従う。[ベトナム航空T2案内](https://www.vietnamairlines.com/in/en/vietnam-airlines/press-room/news/2026/Update-International-Check-in-Counter-Locations-at-Terminal-2-Noi-Bai-Airport)
+
+5/2ジャカルタ到着の3日前から**All Indonesia入国申告**を準備する。便名、最初の宿の住所、帰国旅程を用意してQRを保存。ビザ・入国資格も確認する。[入国申告案内](https://batam.imigrasi.go.id/berita/2025/09/penumpang-yang-tiba-di-tiga-bandara-internasional-dan-pelabuhan-di-batam-wajib-deklarasi-kedatangan-melalui-aplikasi-all-indonesia)
+
+5/8はDPSでVN640・VN408の搭乗券と荷物タグの最終目的地**ICN**を確認。SGNでは乗継保安検査と次のゲートを確認してから食事を取る。荷物がSGNまでなら係員に入国・荷物回収・再手続きの動線を確認する。[乗継手荷物案内](https://www.vietnamairlines.com/jp/en/help-desk/common-topics/Baggage/support-baggage-for-connecting-flights)
