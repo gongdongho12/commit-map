@@ -7,11 +7,15 @@ tags: ["Taipei", "Ximending", "Wonderwall", "Beitou", "Budget eats", "Revisit lo
 flights:
   IT603:
     airline: "Tigerair Taiwan"
-    note: "Flight chosen by the traveler. Public timetable 00:30 → 02:15 for reference; arrive at Incheon Airport on the night of 2/25. The first-morning rest is separate from the three Wonderwall nights"
+    note: "Confirmed ticket issued Aug 20, 2026. Feb 26, Incheon T1 00:30 → Taoyuan T1 02:15. One cabin bag up to 10 kg; no checked baggage."
   ZE782:
     airline: "Eastar Jet"
-    note: "Flight chosen by the traveler. Winter public timetable 02:35 → 06:05 for reference. Head to the airport on the night of 3/1 and arrive in Cheongju on the morning of 3/2"
+    note: "PRIVIA ticket issued. Mar 2, Taoyuan 02:35 → Cheongju 06:05. 15 kg baggage included. Transfer to the airport on Mar 1 night and confirm passport details before departure."
 expenses:
+  "이스타 ZE782 귀국편":
+    title: "Eastar Jet ZE782 return"
+    bookingSource: "PRIVIA"
+    note: "KRW 128,670 paid, including KRW 3,600 ticketing fee."
   "원더월 시먼딩 3박":
     title: "Wonderwall Ximending, 3 nights"
     unit: " nights"
@@ -46,6 +50,10 @@ locations:
     name: "Taipei Main Station Airport MRT A1"
     note: "Aim to depart between 21:30 and 22:00 and arrive at the airport between 22:30 and 23:00"
 ---
+
+PRIVIA ticket issued. Mar 2, Taoyuan 02:35 → Cheongju 06:05. 15 kg baggage included. Transfer to the airport on Mar 1 night and confirm passport details before departure. KRW 128,670 paid, including KRW 3,600 ticketing fee.
+
+The IT603 ticket is issued through AliExpress. The Agoda reservation has been updated; revised hotel dates and charges still need to be matched against the new confirmation.
 
 **The three nights at Wonderwall Ximending, 2/26 to 3/1, are the traveler's chosen itinerary.** A separate room is needed right after arriving in the early morning of 2/26. For the first morning, an extra sleeping room is recommended, and during the day you only visit nearby eateries. Rather than spending more time on 101 and Dihua Street as in the New Year trip, focus on **one day in Beitou and meals and rest near the hotel**.
 

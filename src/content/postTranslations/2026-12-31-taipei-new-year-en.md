@@ -3,7 +3,7 @@ postSlug: "2026-12-31-taipei-new-year"
 title: "Taipei New Year Trip · Yehliu, Shifen, Jiufen and Taipei 101"
 excerpt: "Taipei and the northeast coast with a New Year’s Day guided tour, two nights at York Hotel, and an overnight flight home."
 country: "Taiwan"
-tags: ["Taipei", "New Year", "2027", "3 nights", "Hotel comparison", "Revisit lottery", "Night markets"]
+tags: ["Taipei", "New Year", "2027", "3 nights", "Hotel comparison", "Repeat visitor prize", "Night markets"]
 flights:
   TR873:
     airline: "Scoot"
@@ -15,7 +15,7 @@ flights:
 locations:
   "타오위안 국제공항 T1":
     name: "Taoyuan Airport Terminal 1"
-    note: "Clear immigration and take a late-night taxi or prebooked car."
+    note: "After immigration, upload the return ticket using the winner email. Redeem the credit at the T1 B1 7-ELEVEN before boarding bus 1819, or visit a branch near CU Hotel later that morning."
   "CU 호텔 타이베이":
     name: "CU Hotel Taipei"
     note: "Use the Dec 31 booking for after-midnight arrival. Check out by 11:00."
@@ -43,7 +43,7 @@ locations:
   "라오허 야시장 · 쑹산츠유궁":
     name: "Raohe Night Market · Songshan Ciyou Temple"
     note: "Aim for dinner around 18:00."
-  "룽산사":
+  "용산사":
     name: "Longshan Temple"
     note: "Visit after leaving luggage at the hotel."
   "시먼딩 · 아종면선":
@@ -100,7 +100,7 @@ expenses:
     bookingSource: "Agoda"
   "이스타 ZE782 귀국편":
     title: "Eastar Jet ZE782 return"
-    note: "Fare and booking channel pending confirmation."
+    note: "KRW 172,800 paid."
   "CU 호텔 타이베이 1박":
     title: "CU Hotel Taipei · 1 night"
     unit: " night"
@@ -131,13 +131,19 @@ expenses:
     note: "Check for Solist Madeira 700 mL at Taipei 101 B1 on Jan 2. Taiwan retailer reference price: NT$4,000, about KRW 162,000."
   "이지카드 지원금 잔액":
     title: "EasyCard stored balance"
-    note: "Approximate KRW 250,000 in stored value, available at eligible merchants. Count only actual EasyCard purchases against it."
+    note: "Previous balance estimate. Check the receipt after redemption before combining any amounts."
+  "청주공항역 → 오송 → 수서":
+    title: "Cheongju Airport Station → Osong → Suseo"
+    note: "Total paid for the 06:54 and 07:53 trains."
+  "대만 재방문 당첨금":
+    title: "Taiwan repeat visitor prize"
+    note: "Won NT$5,000. Collect after arrival on Jan 1."
 ---
 
 ## Taipei New Year itinerary
 
 - Dec 31 | TR873 Incheon T1 → Taoyuan T1. Agoda booking: 23:00 → 00:45 the next day. The flight-status panel shows 22:55 → 00:35.
-- Jan 1 | Overnight taxi → CU Hotel (Dec 31 reservation) → check out by 11:00 → leave luggage at York Hotel (13 Nanyang St.) → meet at 11:40 outside the post office at South Gate 1.
+- Jan 1 | After immigration, redeem the travel credit if the QR code is ready. Take bus 1819 to Taipei, then continue to CU Hotel on the Dec 31 booking. Check out by 11:00, leave luggage at York Hotel and meet at 11:40 outside the South Gate 1 post office.
 - Jan 1 tour | Look for the red R Day Tour flag. Yehliu → Shifen Old Street → Shifen Waterfall → Jiufen, subject to the guide’s route. Scheduled end 20:40. York check-in closes at 23:00.
 - Jan 2 | Red Line from Taipei Main Station to Taipei 101/World Trade Center → Xinyi → Songshan Ciyou Temple and Raohe Night Market.
 - Jan 3 | Leave luggage at York after checkout → Blue Line to Longshan Temple → Bopiliao → walk to Ximending → collect luggage → take Airport MRT from A1 around 21:30–22:00.
@@ -145,17 +151,13 @@ expenses:
 
 CU: KRW 53,049. York: USD 83.26. TR873: KRW 128,054. Tour: KRW 8,615. The overlapping, refundable Twin Star Inn reservation cost KRW 352,821. Longshan Inn showed no rooms for Jan 1–3.
 
-## Revisit Lottery · First Application
+## Repeat visitor prize · NT$5,000 to collect
 
-Since there is a record of visiting Kaohsiung, check the revisit conditions and apply. **e-Gate registration is an automated immigration procedure and is separate from applying for the prize.** Per the [Immigration Agency notice](https://www.immigration.gov.tw/5385/7445/7889/7892/50764/cp_news), travelers without a residence permit fill in [TWAC](https://twac.immigration.gov.tw/?hl=ko-KR) before entry even after registering.
-
-Under the [Tourism Administration's official rules](https://5000.taiwan.net.tw/campaign_rules_en.html), the revisit prize is a **NT$5,000 draw**. You must meet the eligibility, such as an entry record since 2023 up to the day before registration and a stay of 3-90 days on this trip. **For this trip, the registration period is 2026/10/3-12/25, based on the Taiwan arrival date of 1/1.** You join the draw every Wednesday, and registration and winning are each limited to once per trip. Register the February trip separately, but receiving the prize twice is not guaranteed.
-
-If you win, **submit your return air ticket through the email link within 24 hours after entry for verification**, and **collect the prize at a 7-ELEVEN within 24 hours after verification with your passport and the exchange QR code**. Leave time to handle this before lunch on the first day. It may end when the budget runs out, and the prize is not included in the confirmed budget.
+I won the repeat visitor draw for this trip. Before departure, save the winner email and the ZE782 return ticket image and complete the [Taiwan Arrival Card](https://twac.immigration.gov.tw/). Within 24 hours of entering Taiwan, upload the ticket using the email link. Within 24 hours of verification, present the QR code and passport at a 7-ELEVEN to load the credit onto an EasyCard. The card balance is capped at NT$10,000. If it already holds more than NT$5,000, buy a new card for the credit. [Official redemption rules](https://5000.taiwan.net.tw/campaign_rules_en.html)
 
 ## Budget and net spending
 
-Known bookings total approximately KRW 300,743. The EasyCard balance of around KRW 250,000 is for eligible local purchases. Use it first for transit and participating shops. The return Airport MRT is NT$160.
+The outbound flight, hotels, tour and two booked trains in Korea come to about KRW 489,743, including the converted hotel price. The return flight ZE782 cost KRW 172,800. Check the EasyCard balance after collecting the NT$5,000 prize. The return Airport MRT fare is NT$160.
 
 ## Food neighborhoods and a social night out
 

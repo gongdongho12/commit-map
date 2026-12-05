@@ -5,7 +5,6 @@ endDate: 2027-02-10
 nights: 4
 country: "중국"
 tripType: ["culture", "healing", "food", "sightseeing"]
-draft: true
 flights:
   - flightNo: "QW902"
     date: "2027-02-06"
