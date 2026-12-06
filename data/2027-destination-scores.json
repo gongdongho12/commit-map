@@ -1,0 +1,128 @@
+{
+  "model_version": "2.0",
+  "weights": {
+    "cost": 12,
+    "usable_time": 10,
+    "style": 10,
+    "weather": 25,
+    "leave": 5,
+    "event": 25,
+    "novelty": 8,
+    "execution": 5
+  },
+  "budget_anchor_krw": 3000000,
+  "results": [
+    {
+      "id": "NCE-SEP",
+      "window": "2027-09-10/19",
+      "scores": {
+        "cost": null,
+        "usable_time": null,
+        "style": 80,
+        "weather": null,
+        "event": null,
+        "execution": null,
+        "leave": null,
+        "novelty": null
+      },
+      "coverage_percent": 10,
+      "known_weighted_points": 8.0,
+      "possible_total_range": [
+        8.0,
+        98.0
+      ],
+      "provisional_known_score": 80.0,
+      "blocked_constraints": [],
+      "unresolved_constraints": [
+        "booked_legs_compatible",
+        "return_deadline_met",
+        "leave_cap_met"
+      ],
+      "status": "unranked_missing_evidence"
+    },
+    {
+      "id": "MXP-SEP",
+      "window": "2027-09-10/19",
+      "scores": {
+        "cost": null,
+        "usable_time": null,
+        "style": null,
+        "weather": null,
+        "event": 0,
+        "execution": null,
+        "leave": null,
+        "novelty": null
+      },
+      "coverage_percent": 25,
+      "known_weighted_points": 0.0,
+      "possible_total_range": [
+        0.0,
+        75.0
+      ],
+      "provisional_known_score": 0.0,
+      "blocked_constraints": [],
+      "unresolved_constraints": [
+        "booked_legs_compatible",
+        "return_deadline_met",
+        "leave_cap_met"
+      ],
+      "status": "unranked_missing_evidence"
+    },
+    {
+      "id": "LHR-SEP",
+      "window": "2027-09-10/19",
+      "scores": {
+        "cost": null,
+        "usable_time": null,
+        "style": null,
+        "weather": null,
+        "event": null,
+        "execution": null,
+        "leave": null,
+        "novelty": null
+      },
+      "coverage_percent": 0,
+      "known_weighted_points": 0,
+      "possible_total_range": [
+        0,
+        100
+      ],
+      "provisional_known_score": null,
+      "blocked_constraints": [],
+      "unresolved_constraints": [
+        "booked_legs_compatible",
+        "return_deadline_met",
+        "leave_cap_met"
+      ],
+      "status": "unranked_missing_evidence"
+    },
+    {
+      "id": "SYD-OCT",
+      "window": "2027-10-02/11",
+      "scores": {
+        "cost": null,
+        "usable_time": null,
+        "style": null,
+        "weather": null,
+        "event": null,
+        "execution": null,
+        "leave": null,
+        "novelty": null
+      },
+      "coverage_percent": 0,
+      "known_weighted_points": 0,
+      "possible_total_range": [
+        0,
+        100
+      ],
+      "provisional_known_score": null,
+      "blocked_constraints": [],
+      "unresolved_constraints": [
+        "booked_legs_compatible",
+        "return_deadline_met",
+        "leave_cap_met"
+      ],
+      "status": "unranked_missing_evidence"
+    }
+  ]
+}

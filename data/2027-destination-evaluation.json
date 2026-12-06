@@ -1,0 +1,81 @@
+{
+  "budget_anchor_krw": 3000000,
+  "budget_note": "계산 예시용 300만원 기준. 사용자 확정 예산이 아니며 실제 견적 입력 전 비용 점수는 비워둠",
+  "candidates": [
+    {
+      "id": "NCE-SEP",
+      "window": "2027-09-10/19",
+      "inputs": {
+        "style_rating": 4,
+        "leave_days": 2,
+        "destination_days": null
+      },
+      "notes": "니스는 사용자 관심 후보. 취향 4/5는 잠정 해석이며 확인된 즐거움 점수가 아님. 실제 항공편·현지 일수·날씨·행사 방문 가능 시간 미확인",
+      "constraints": {
+        "booked_legs_compatible": null,
+        "return_deadline_met": null,
+        "leave_cap_met": null
+      },
+      "evidence": {
+        "style_rating": "사용자 발언을 바탕으로 한 잠정 해석",
+        "novelty": "기존 여행 활동과 비교할 상세 일정 미입력",
+        "execution": "항공권·숙소·환승·행사 입장 조건 확인 전 미평가"
+      }
+    },
+    {
+      "id": "MXP-SEP",
+      "window": "2027-09-10/19",
+      "inputs": {
+        "leave_days": 2,
+        "event_rating": 0
+      },
+      "notes": "밀라노 패션위크 9/21~27은 여행 창 밖. 행사 점수는 패션위크에 한정",
+      "constraints": {
+        "booked_legs_compatible": null,
+        "return_deadline_met": null,
+        "leave_cap_met": null
+      },
+      "evidence": {
+        "style_rating": null,
+        "novelty": "기존 여행 활동과 비교할 상세 일정 미입력",
+        "execution": "항공권·숙소·환승·행사 입장 조건 확인 전 미평가"
+      }
+    },
+    {
+      "id": "LHR-SEP",
+      "window": "2027-09-10/19",
+      "inputs": {
+        "leave_days": 2
+      },
+      "notes": "런던 디자인 페스티벌 9/18~26. 관람과 한국 도착 9/19 양립 가능한 귀국편 확인 전 행사 점수 미평가",
+      "constraints": {
+        "booked_legs_compatible": null,
+        "return_deadline_met": null,
+        "leave_cap_met": null
+      },
+      "evidence": {
+        "style_rating": null,
+        "novelty": "기존 여행 활동과 비교할 상세 일정 미입력",
+        "execution": "항공권·숙소·환승·행사 입장 조건 확인 전 미평가"
+      }
+    },
+    {
+      "id": "SYD-OCT",
+      "window": "2027-10-02/11",
+      "inputs": {
+        "leave_days": 4
+      },
+      "notes": "호주 관심은 확인됐지만 시드니 선호 강도·실제 항공권·날씨·행사 점수 미확인. 9월 후보와 다른 창이므로 직접 순위 비교하지 않음",
+      "constraints": {
+        "booked_legs_compatible": null,
+        "return_deadline_met": null,
+        "leave_cap_met": null
+      },
+      "evidence": {
+        "style_rating": null,
+        "novelty": "기존 여행 활동과 비교할 상세 일정 미입력",
+        "execution": "항공권·숙소·환승·행사 입장 조건 확인 전 미평가"
+      }
+    }
+  ]
+}

@@ -11,7 +11,7 @@
     "chuseok": 0.35,
     "october": 0.35
   },
-  "fixed_annual_leave_days": 10,
+  "fixed_annual_leave_days": 11,
   "axes": [
     {
       "id": "taipei",

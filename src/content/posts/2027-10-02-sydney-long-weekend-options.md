@@ -1,13 +1,13 @@
 ---
-title: "개천절·한글날 연휴 시드니 8박 계획안"
+title: "임시 계획중 · 개천절·한글날 연휴 시드니 후보"
 titleEn: "Sydney for Korea's October Holidays — 8 Nights"
 date: 2027-10-02
 endDate: 2027-10-11
 nights: 8
 country: "호주"
 tripType: ["sightseeing", "nature", "food", "culture"]
-visibility: "hidden"
-draft: false
+visibility: "public"
+draft: true
 flights:
   - flightNo: "KE401"
     date: "2027-10-02"
@@ -99,3 +99,11 @@ excerpt: "2027년 10/2–11 시드니 한 도시 계획안. 현재 대한항공 
 - 수하물·좌석·결제 수수료를 포함하고, 다구간은 도시 간 항공·기차비까지 합산
 - CBD 숙소 8박의 총액·취소 조건과 공항 왕복 교통 비교
 - 블루마운틴 열차·현장 셔틀과 오페라하우스 투어 날짜별 운영 재확인
+
+## 여행지 평가 기준 갱신
+
+시드니는 확정 목적지가 아닌 10월 비교 후보다. 축제 25%·날씨 25%·추가 총비용 12%·실제 여행 시간 10%·취향 10%·새로운 경험 8%·실행 가능성 5%·연차 효율 5%로 평가한다. 실견적·실제 항공 시각·행사 참석 조건을 확인하기 전 최종 점수는 미평가다. 기존 81점은 초기 계획 점수이며 새 기준 점수가 아니다.
+
+호주 관광청은 봄(9~11월)의 평균 일일 기온 범위를 11~23℃로 안내한다. 10월만의 월별 평년값이나 2027년 예보로 해석하지 않는다. 해안 산책·페리·도심 활동과 수영의 기후 적합도는 별도로 평가한다. [호주 관광청 날씨 안내](https://www.australia.com/en/facts-and-planning/weather-in-australia/sydney-weather.html)
+
+연차는 10/5·6·7·8 총 4일이다. 추석 여행과 다른 창이므로 [하노이 스톱오버 후보](/posts/2027-09-10-hanoi-stopover-options/ko/)와 동일 순위표로 섞지 않는다.
