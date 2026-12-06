@@ -20,11 +20,6 @@
       "note": "Sydney flights and hotels are not booked. Four leave days: October 5–8. Weather and event evidence must be completed before ranking.",
       "country": "Australia"
     },
-    "블루마운틴·카툼바": {
-      "name": "Blue Mountains · Katoomba",
-      "note": "Sydney flights and hotels are not booked. Four leave days: October 5–8. Weather and event evidence must be completed before ranking.",
-      "country": "Australia"
-    },
     "본다이 비치·쿠지 해안 산책로": {
       "name": "Bondi Beach · Coogee Coastal Walk",
       "note": "Sydney flights and hotels are not booked. Four leave days: October 5–8. Weather and event evidence must be completed before ranking.",
