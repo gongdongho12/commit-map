@@ -1,0 +1,392 @@
+{
+  "criteria_weights": {
+    "annual_leave_efficiency": 0.3,
+    "style_fit": 0.25,
+    "experience_variety": 0.2,
+    "logistics_and_activity_density": 0.15,
+    "booking_readiness": 0.1
+  },
+  "axis_weights": {
+    "taipei": 0.3,
+    "chuseok": 0.35,
+    "october": 0.35
+  },
+  "fixed_annual_leave_days": 10,
+  "axes": [
+    {
+      "id": "taipei",
+      "options": [
+        {
+          "id": "T01-004",
+          "route": "100안 004 · A1/B1/C4 예약투어·베이터우·카발란 추천",
+          "annual_leave_days": 1,
+          "scores": {
+            "annual_leave_efficiency": 93.33,
+            "style_fit": 96.0,
+            "experience_variety": 95.0,
+            "logistics_and_activity_density": 73.33,
+            "booking_readiness": 70.0
+          }
+        },
+        {
+          "id": "T02-008",
+          "route": "100안 008 · A1/B2/C4 실내 베이터우 강조",
+          "annual_leave_days": 1,
+          "scores": {
+            "annual_leave_efficiency": 93.33,
+            "style_fit": 96.0,
+            "experience_variety": 95.0,
+            "logistics_and_activity_density": 66.67,
+            "booking_readiness": 60.0
+          }
+        },
+        {
+          "id": "T03-012",
+          "route": "100안 012 · A1/B3/C4 베이터우 뒤 융캉제",
+          "annual_leave_days": 1,
+          "scores": {
+            "annual_leave_efficiency": 93.33,
+            "style_fit": 88.0,
+            "experience_variety": 90.0,
+            "logistics_and_activity_density": 66.67,
+            "booking_readiness": 60.0
+          }
+        },
+        {
+          "id": "T04-016",
+          "route": "100안 016 · A1/B4/C4 온천 반일·휴식",
+          "annual_leave_days": 1,
+          "scores": {
+            "annual_leave_efficiency": 93.33,
+            "style_fit": 84.0,
+            "experience_variety": 90.0,
+            "logistics_and_activity_density": 66.67,
+            "booking_readiness": 60.0
+          }
+        },
+        {
+          "id": "T05-020",
+          "route": "100안 020 · A1/B5/C4 온천 매진 대안",
+          "annual_leave_days": 1,
+          "scores": {
+            "annual_leave_efficiency": 93.33,
+            "style_fit": 80.0,
+            "experience_variety": 85.0,
+            "logistics_and_activity_density": 60.0,
+            "booking_readiness": 50.0
+          }
+        },
+        {
+          "id": "T06-002",
+          "route": "100안 002 · A1/B1/C2 시내 위스키 테이스팅",
+          "annual_leave_days": 1,
+          "scores": {
+            "annual_leave_efficiency": 93.33,
+            "style_fit": 92.0,
+            "experience_variety": 90.0,
+            "logistics_and_activity_density": 73.33,
+            "booking_readiness": 60.0
+          }
+        },
+        {
+          "id": "T07-003",
+          "route": "100안 003 · A1/B1/C3 시내 리쿼샵·바·면세",
+          "annual_leave_days": 1,
+          "scores": {
+            "annual_leave_efficiency": 93.33,
+            "style_fit": 88.0,
+            "experience_variety": 90.0,
+            "logistics_and_activity_density": 73.33,
+            "booking_readiness": 60.0
+          }
+        },
+        {
+          "id": "T08-024",
+          "route": "100안 024 · A2/B1/C4 실내 휴식과 증류소",
+          "annual_leave_days": 1,
+          "scores": {
+            "annual_leave_efficiency": 93.33,
+            "style_fit": 84.0,
+            "experience_variety": 90.0,
+            "logistics_and_activity_density": 73.33,
+            "booking_readiness": 60.0
+          }
+        },
+        {
+          "id": "T09-044",
+          "route": "100안 044 · A3/B1/C4 신이 저녁과 증류소",
+          "annual_leave_days": 1,
+          "scores": {
+            "annual_leave_efficiency": 93.33,
+            "style_fit": 80.0,
+            "experience_variety": 85.0,
+            "logistics_and_activity_density": 73.33,
+            "booking_readiness": 60.0
+          }
+        },
+        {
+          "id": "T10-064",
+          "route": "100안 064 · A4/B1/C4 우천 대체 일정 포함",
+          "annual_leave_days": 1,
+          "scores": {
+            "annual_leave_efficiency": 93.33,
+            "style_fit": 68.0,
+            "experience_variety": 85.0,
+            "logistics_and_activity_density": 60.0,
+            "booking_readiness": 50.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "chuseok",
+      "options": [
+        {
+          "id": "H01",
+          "route": "9/10–16 하노이 시내·미식 집중, 9/16 귀국 가정",
+          "annual_leave_days": 1,
+          "scores": {
+            "annual_leave_efficiency": 93.33,
+            "style_fit": 96.0,
+            "experience_variety": 70.0,
+            "logistics_and_activity_density": 93.33,
+            "booking_readiness": 60.0
+          }
+        },
+        {
+          "id": "H02",
+          "route": "9/10–16 하노이 + 닌빈 2박 육로 이동, 9/16 귀국 가정",
+          "annual_leave_days": 1,
+          "scores": {
+            "annual_leave_efficiency": 93.33,
+            "style_fit": 100.0,
+            "experience_variety": 90.0,
+            "logistics_and_activity_density": 80.0,
+            "booking_readiness": 60.0
+          }
+        },
+        {
+          "id": "H03",
+          "route": "9/10–16 하노이 + 깟바섬, 9/16 귀국 가정",
+          "annual_leave_days": 1,
+          "scores": {
+            "annual_leave_efficiency": 93.33,
+            "style_fit": 92.0,
+            "experience_variety": 80.0,
+            "logistics_and_activity_density": 66.67,
+            "booking_readiness": 50.0
+          }
+        },
+        {
+          "id": "H04",
+          "route": "9/10–16 하노이 + 하롱베이, 9/16 귀국 가정",
+          "annual_leave_days": 1,
+          "scores": {
+            "annual_leave_efficiency": 93.33,
+            "style_fit": 80.0,
+            "experience_variety": 60.0,
+            "logistics_and_activity_density": 66.67,
+            "booking_readiness": 60.0
+          }
+        },
+        {
+          "id": "H05",
+          "route": "9/10–16 하노이 in → 다낭·호이안 → 다낭 out 오픈조",
+          "annual_leave_days": 1,
+          "scores": {
+            "annual_leave_efficiency": 93.33,
+            "style_fit": 88.0,
+            "experience_variety": 90.0,
+            "logistics_and_activity_density": 60.0,
+            "booking_readiness": 40.0
+          }
+        },
+        {
+          "id": "H06",
+          "route": "9/10–16 하노이 + 후에·다낭, 귀국편 별도 비교",
+          "annual_leave_days": 1,
+          "scores": {
+            "annual_leave_efficiency": 93.33,
+            "style_fit": 84.0,
+            "experience_variety": 90.0,
+            "logistics_and_activity_density": 60.0,
+            "booking_readiness": 40.0
+          }
+        },
+        {
+          "id": "H07",
+          "route": "9/10–19 하노이 + 다낭·호이안, 여유 2일 연장",
+          "annual_leave_days": 2,
+          "scores": {
+            "annual_leave_efficiency": 83.33,
+            "style_fit": 88.0,
+            "experience_variety": 100.0,
+            "logistics_and_activity_density": 66.67,
+            "booking_readiness": 30.0
+          }
+        },
+        {
+          "id": "H08",
+          "route": "9/10–19 하노이 → 루앙프라방 오픈조",
+          "annual_leave_days": 2,
+          "scores": {
+            "annual_leave_efficiency": 83.33,
+            "style_fit": 92.0,
+            "experience_variety": 100.0,
+            "logistics_and_activity_density": 53.33,
+            "booking_readiness": 20.0
+          }
+        },
+        {
+          "id": "H09",
+          "route": "9/10–19 하노이 → 씨엠립 오픈조",
+          "annual_leave_days": 2,
+          "scores": {
+            "annual_leave_efficiency": 83.33,
+            "style_fit": 88.0,
+            "experience_variety": 100.0,
+            "logistics_and_activity_density": 53.33,
+            "booking_readiness": 20.0
+          }
+        },
+        {
+          "id": "H10",
+          "route": "9/10–19 하노이 → 방콕 오픈조",
+          "annual_leave_days": 2,
+          "scores": {
+            "annual_leave_efficiency": 83.33,
+            "style_fit": 84.0,
+            "experience_variety": 85.0,
+            "logistics_and_activity_density": 66.67,
+            "booking_readiness": 40.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "october",
+      "options": [
+        {
+          "id": "O01",
+          "route": "10/2–11 시드니 한 도시 + 블루마운틴 당일",
+          "annual_leave_days": 4,
+          "scores": {
+            "annual_leave_efficiency": 73.33,
+            "style_fit": 100.0,
+            "experience_variety": 100.0,
+            "logistics_and_activity_density": 80.0,
+            "booking_readiness": 20.0
+          }
+        },
+        {
+          "id": "O02",
+          "route": "10/2–11 멜버른 한 도시 + 근교 일일투어",
+          "annual_leave_days": 4,
+          "scores": {
+            "annual_leave_efficiency": 73.33,
+            "style_fit": 92.0,
+            "experience_variety": 95.0,
+            "logistics_and_activity_density": 86.67,
+            "booking_readiness": 20.0
+          }
+        },
+        {
+          "id": "O03",
+          "route": "10/2–11 시드니 + 멜버른 두 도시",
+          "annual_leave_days": 4,
+          "scores": {
+            "annual_leave_efficiency": 73.33,
+            "style_fit": 88.0,
+            "experience_variety": 90.0,
+            "logistics_and_activity_density": 60.0,
+            "booking_readiness": 20.0
+          }
+        },
+        {
+          "id": "O04",
+          "route": "10/2–11 브리즈번 + 골드코스트",
+          "annual_leave_days": 4,
+          "scores": {
+            "annual_leave_efficiency": 73.33,
+            "style_fit": 92.0,
+            "experience_variety": 90.0,
+            "logistics_and_activity_density": 80.0,
+            "booking_readiness": 20.0
+          }
+        },
+        {
+          "id": "O05",
+          "route": "10/2–11 로스앤젤레스 한 도시",
+          "annual_leave_days": 4,
+          "scores": {
+            "annual_leave_efficiency": 73.33,
+            "style_fit": 92.0,
+            "experience_variety": 95.0,
+            "logistics_and_activity_density": 66.67,
+            "booking_readiness": 20.0
+          }
+        },
+        {
+          "id": "O06",
+          "route": "10/2–11 뉴욕 한 도시",
+          "annual_leave_days": 4,
+          "scores": {
+            "annual_leave_efficiency": 73.33,
+            "style_fit": 92.0,
+            "experience_variety": 100.0,
+            "logistics_and_activity_density": 60.0,
+            "booking_readiness": 20.0
+          }
+        },
+        {
+          "id": "O07",
+          "route": "10/2–11 로스앤젤레스 + 샌프란시스코",
+          "annual_leave_days": 4,
+          "scores": {
+            "annual_leave_efficiency": 73.33,
+            "style_fit": 88.0,
+            "experience_variety": 90.0,
+            "logistics_and_activity_density": 53.33,
+            "booking_readiness": 20.0
+          }
+        },
+        {
+          "id": "O08",
+          "route": "10/2–11 런던 한 도시",
+          "annual_leave_days": 4,
+          "scores": {
+            "annual_leave_efficiency": 73.33,
+            "style_fit": 96.0,
+            "experience_variety": 100.0,
+            "logistics_and_activity_density": 66.67,
+            "booking_readiness": 20.0
+          }
+        },
+        {
+          "id": "O09",
+          "route": "10/2–11 파리 한 도시",
+          "annual_leave_days": 4,
+          "scores": {
+            "annual_leave_efficiency": 73.33,
+            "style_fit": 96.0,
+            "experience_variety": 100.0,
+            "logistics_and_activity_density": 73.33,
+            "booking_readiness": 20.0
+          }
+        },
+        {
+          "id": "O10",
+          "route": "10/2–11 파리 + 브뤼셀 기차 이동",
+          "annual_leave_days": 4,
+          "scores": {
+            "annual_leave_efficiency": 73.33,
+            "style_fit": 92.0,
+            "experience_variety": 100.0,
+            "logistics_and_activity_density": 60.0,
+            "booking_readiness": 20.0
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -67,6 +67,14 @@ locations:
     name: "Sanur Beach Promenade"
     country: "Indonesia"
     note: "Walk in the early morning or late afternoon. The map shows a beach reference point; there is no need to walk from the southern hotel to the north in one go"
+  "케동아난 수산시장 · 짐바란":
+    name: "Kedonganan Fish Market · Jimbaran"
+    country: "Indonesia"
+    note: "Visit in the morning, choose crab or lobster, and have a nearby stall grill or steam it. Agree on the weight, price per kilogram and cooking fee before preparation"
+  "바투르산 일출 등반 · 친구와 함께":
+    name: "Mount Batur Sunrise Trek · With a Friend"
+    country: "Indonesia"
+    note: "Plan for the early morning of May 6 with a friend. A local guide and round-trip vehicle are not booked; recheck access, volcanic alerts and weather before departure"
   "떤선녓 국제공항 (SGN) · 귀국 환승":
     name: "Tan Son Nhat International Airport (SGN) · Return Transit"
     country: "Vietnam"
