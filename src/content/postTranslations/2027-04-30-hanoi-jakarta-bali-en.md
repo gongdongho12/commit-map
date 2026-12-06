@@ -1,7 +1,7 @@
 ---
 postSlug: "2027-04-30-hanoi-jakarta-bali"
 title: "Hanoi, Jakarta and Bali: May Holiday and a Rest in Sanur"
-excerpt: "Apr 30 one night in Hanoi → two nights in Jakarta → recommended domestic flight to Bali on May 3 → five nights in Sanur. Transit at Ho Chi Minh City airport on May 8, arrive at Incheon on May 9. A draft plan with hotels and the domestic flight still undecided."
+excerpt: "Apr 30 Hanoi → Jakarta → booked GA414 to Bali on May 3 → five nights in Sanur. Return via Ho Chi Minh City on May 8 and arrive in Korea May 9. Hotels remain candidates."
 country: "Indonesia"
 countries:
   "베트남": "Vietnam"
@@ -13,9 +13,12 @@ flights:
   VN635:
     airline: "Vietnam Airlines"
     note: "Flight specified by the traveler. Public timetable 20:00 → 00:40 the next day for reference. Arrival in Jakarta is on 5/2; to check in immediately, book the hotel from the 5/1 night."
+  GA414:
+    airline: "Garuda Indonesia"
+    note: "May 3 GA414 booking confirmed by the traveler. CGK → DPS. Ticket times, baggage allowance and fare have not been provided."
   VN640:
     airline: "Vietnam Airlines"
-    note: "The traveler confirmed boarding after moving from Jakarta to Bali. Public timetable 16:00 → 18:40 for reference. The CGK → DPS domestic flight is still undecided."
+    note: "May 8 VN640 DPS → SGN, published timetable 16:00 → 18:40. The May 3 Jakarta–Bali flight GA414 is booked."
   VN408:
     airline: "Vietnam Airlines"
     note: "Flight specified by the traveler. Public timetable 23:45 → 06:40 the next day for reference. Arrival in Korea is on 5/9, with a transit rest at Ho Chi Minh City airport."
@@ -35,7 +38,7 @@ locations:
   "수카르노하타 국제공항 (CGK)":
     name: "Soekarno-Hatta International Airport (CGK)"
     country: "Indonesia"
-    note: "Arrive on VN635 in the early hours of 5/2 and sleep in the city. A domestic flight to Bali around midday on 5/3 is recommended, not yet booked"
+    note: "Arrive on VN635 early May 2; return to CGK for booked GA414 to Bali on May 3. Use ticket times and terminals."
   "머큐어 자카르타 사방 · 숙소 후보":
     name: "Mercure Jakarta Sabang · Hotel Candidate"
     country: "Indonesia"
@@ -51,7 +54,7 @@ locations:
   "응우라라이 국제공항 (DPS)":
     name: "Ngurah Rai International Airport (DPS)"
     country: "Indonesia"
-    note: "Arrive on a domestic flight from Jakarta on 5/3 (recommended). Depart on international flight VN640 on 5/8; tell the two terminals and check-in locations apart"
+    note: "Arrive on booked GA414 May 3; depart on VN640 international flight May 8. Confirm domestic and international terminal access."
   "머큐어 리조트 사누르 · 숙소 후보":
     name: "Mercure Resort Sanur · Hotel Candidate"
     country: "Indonesia"
@@ -72,7 +75,7 @@ locations:
 
 ## Trip Summary
 
-**This is a recommended 8-night, 10-day plan: depart on 4/30, 2027, board the return flight from Bali on 5/8 and arrive in Korea on 5/9.** The route confirmed by the traveler is **Incheon → Hanoi → Jakarta → Bali → Ho Chi Minh City → Incheon**. The date and flight number of the domestic flight between Jakarta and Bali, all lodging and all amounts are still undecided.
+The route is Incheon → Hanoi → Jakarta → Bali → Ho Chi Minh City → Incheon. GA414 from CGK to DPS on May 3 is booked. Ticket times, baggage and fare are pending, as are hotel selections.
 
 Hanoi is a one-night stopover, Jakarta is two nights of room booking including an early-morning arrival, and Bali is five nights at a single Sanur hotel. Hotel candidates are centered on Accor but do not mean confirmed bookings. The transit times and visit times below are planning values with some slack, to be adjusted to actual traffic and tickets.
 
@@ -81,7 +84,7 @@ Hanoi is a one-night stopover, Jakarta is two nights of room booking including a
 | **Fri 4/30** | VN415 Incheon → Hanoi → hotel | One night in Hanoi, rest right after arrival |
 | **Sat 5/1** | Hoan Kiem and the Old Quarter → collect luggage → Hanoi airport → VN635 | Booking the Jakarta room from this day is recommended |
 | **Sun 5/2** | Early-morning check-in in Jakarta → sleep in → around Monas → dinner in Sabang | 2–3 hours of pool time and a nap in the afternoon |
-| **Mon 5/3** | Jakarta → domestic flight to Bali → check in at Sanur | A new domestic flight booking is needed, dinner near the hotel |
+| **Mon 5/3** | Jakarta → booked GA414 → Sanur | Work backward from the ticket departure time; dinner near the hotel |
 | **Tue 5/4** | Southern Sanur beach → cafe and gelato → swim | A day of resting at the hotel |
 | **Wed 5/5** | Optional Ubud palace area, market and cafe → back to Sanur | Only this one day has a long outing |
 | **Thu 5/6** | Northern Sanur walk and a fish set meal → hotel rest | If you postponed Ubud, swap with this day |
@@ -97,7 +100,7 @@ timeline
   4/30 Hanoi : VN415 evening arrival : One night in Hanoi
   5/1 Hanoi stroll : Hoan Kiem and the Old Quarter : VN635 to Jakarta
   5/2 Jakarta : Early-morning check-in and sleeping in : Around Monas and dinner in Sabang
-  5/3 Move to Bali : New CGK to DPS domestic flight booking : Start of five nights in Sanur
+  5/3 Move to Bali : Booked GA414 from CGK to DPS : Start five nights in Sanur
   5/4 Sanur : Beach walk : Pool and cafe
   5/5 Optional Ubud : Market and palace area : Back to Sanur in the evening
   5/6 North Sanur : Fish set meal : Hotel rest in the afternoon
@@ -114,13 +117,13 @@ timeline
 |---|---|---|
 | 4/30 **VN415** | ICN 18:05 → HAN 20:35 | Skip night sightseeing on the first day in Hanoi |
 | 5/1 **VN635** | HAN 20:00 → **CGK 5/2 00:40** | Book the Jakarta stay from 5/1 and tell the hotel about the early-morning arrival |
-| **5/3 CGK → DPS recommended** | Flight number and time undecided, separate booking needed | Compare departures around midday. About 2 hours of flight, and the local clock adds 1 hour |
+| **5/3 GA414 · booked** | CGK → DPS, ticket times not supplied | Bali is one hour ahead of Jakarta; use the ticket time to plan transfers |
 | 5/8 **VN640** | DPS 16:00 → SGN 18:40 | The departure airport in Bali is DPS, not Jakarta |
 | 5/8 **VN408** | SGN 23:45 → **ICN 5/9 06:40** | The end date is 5/9, the day of arrival in Korea |
 
 Lookup sources: [VN415](https://www.flight.info/VN415), [VN635](https://www.flight.info/VN635), [VN640](https://www.flight.info/VN640), [VN408](https://www.flight.info/VN408). They refer to the 2027 summer timetable period and may change later.
 
-**Securing the CGK → DPS connecting flight comes first.** Do not assume this leg is included in the existing international tickets. Compare the 5/3 daytime flights and the total price including baggage, then match the hotel dates. Also check whether the departure airport in Jakarta is **CGK or HLP**. This recommended plan assumes departure from CGK.
+**GA414 on May 3 is booked.** Public route information identifies CGK to DPS, with CGK Terminal 3 and the DPS domestic terminal. Published times vary by validity period, so they are not used as the confirmed May 3 time. Check the ticket time, terminal and baggage. [GA414 route](https://flyteam.jp/en/flightnumber/GA414)
 
 ## Lodging Layout · All Unbooked Candidates
 
@@ -152,7 +155,7 @@ On Sabang, share two or three dishes, such as **satay + nasi goreng**, and marta
 
 ## 5/3 · Domestic Flight, Then Settle into One Place in Sanur
 
-**Searching for flights departing CGK between 12:00 and 14:00 is recommended.** This time is not a booked flight. Once confirmed, work backward for hotel departure by adding 1–2 hours of city transit to arriving at the airport 2 hours before departure. Including the time difference between Jakarta and Bali, Sanur check-in may be late in the afternoon.
+Plan hotel departure **3–4 hours before the booked GA414 departure time**, allowing 1–2 hours on the road and 2 hours at the airport. Confirm the actual ticket time first. If arrival in Sanur is in the evening, move the beach walk to the next morning.
 
 For the car ride from Bali airport to Sanur, **allow 45–90 minutes as planning slack**, which can grow with traffic. On arrival day, go no further than check-in, a short beach walk and a nearby dinner. A hotel move that goes up to Ubud first and then back to Sanur is not in the base plan.
 
@@ -190,15 +193,15 @@ Check **whether baggage is checked through to Incheon from Bali and whether the 
 |---|---|---|
 | Delayed arrival in Hanoi or lack of sleep | Shrink the 5/1 morning walk to 1 hour after lunch | Target arrival at the airport at 17:00 |
 | Tired in Jakarta | Skip Monas, only the hotel pool and dinner on Sabang | The 5/3 domestic flight day |
-| Domestic flight price or time is poor | Moving on 5/4 instead of 5/3 is also possible, swapping to 3 nights in Jakarta and 4 in Bali | 5/8 must depart from DPS |
+| GA414 delay or schedule change | Skip the arrival-day beach walk and inform the hotel of late arrival | Match hotel nights to any changed ticket date |
 | Ubud traffic or weather is a burden | Swap 5/5 and 5/6 or skip Ubud entirely | The consecutive Sanur nights and the rest day before flying home |
 | Congestion on the day of leaving Bali | Skip the last beach walk, leave early for the airport | VN640 check-in and boarding |
 
-The next order is **confirm actual international flight times and connected-ticket conditions → secure the CGK–DPS domestic flight → a Jakarta hotel that allows early-morning check-in → the Bali and Hanoi hotels.** When amounts for hotels, the domestic flight, transport and meals are received, add them to the expense table.
+Next confirm international ticket times and connections, GA414 times and baggage, then the Jakarta early-morning room and Bali/Hanoi hotels. Add only documented charges to the budget.
 
 ## Booking dependencies and airport transfers
 
-Confirm the CGK–DPS domestic flight before locking hotel dates. Compare the actual airport and terminal, local departure time and total with checked baggage. For a proposed noon departure, plan to leave the Jakarta hotel around 08:00–09:00; for 14:00, around 10:00–11:00. These planning windows allow 1–2 hours on the road and 2 hours at the airport.
+Plan hotel departure **3–4 hours before the booked GA414 departure time**, allowing 1–2 hours on the road and 2 hours at the airport. Confirm the actual ticket time first. If arrival in Sanur is in the evening, move the beach walk to the next morning.
 
 For the Jakarta room booked from May 1, save written confirmation that it will be held for arrival in the early hours of May 2, with reception and driver contact details. For both Hanoi transfers, set the destination to **HAN Terminal 2, International Arrivals/Departures** as appropriate. Follow the day's counter signs because the international counter layout changed in October 2026. [Vietnam Airlines T2 notice](https://www.vietnamairlines.com/in/en/vietnam-airlines/press-room/news/2026/Update-International-Check-in-Counter-Locations-at-Terminal-2-Noi-Bai-Airport)
 
