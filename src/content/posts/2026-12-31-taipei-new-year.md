@@ -90,14 +90,6 @@ expenses:
     excludeFromTotal: true
     bookingSource: "G마켓 · 하나투어"
     note: "1/1 성인 1인 왕복 조회가. 쿠폰 적용 시 9,000원 표시, 실제 적용 여부는 결제창 확인. 이지카드 보유. 미구매. 입국 1/1 새벽 T1 지하 1층, 귀국 1/3 밤 타이베이 버스터미널 4층 409번."
-  - category: "shopping"
-    title: "카발란 솔리스트 마데이라 700mL"
-    date: "2027-01-02"
-    amount: 4000
-    currency: "TWD"
-    krwAmount: 161636
-    excludeFromTotal: true
-    note: "구매 후보. 반차오 BR Whisky 참고가이며 해당 상품은 온라인 품절 표시. 타이베이 101 지하 1층 카발란에서 재고와 가격 확인."
   - category: "etc"
     title: "이지카드 지원금 잔액"
     amount: 250000
@@ -184,14 +176,6 @@ locations:
     visitDate: "1/2"
     link: "https://www.google.com/maps/search/?api=1&query=台北101"
     note: "오후 쇼핑·야경. 12/31 자정 불꽃 관람 일정이 아님. 전망대는 날씨·당일 가격을 보고 선택"
-  - name: "카발란 타이베이 101 매장"
-    lat: 25.0338
-    lng: 121.565
-    type: shopping
-    order: 10
-    visitDate: "1/2"
-    link: "https://www.taipei-101.com.tw/en/food/content/6f45be4a-bc36-4b5b-a4c7-c286d5a9d082"
-    note: "101 쇼핑몰 지하 1층. 솔리스트 마데이라와 매장 한정 싱글 캐스크 문의."
   - name: "치아더 · 쑹산 과자 쇼핑"
     lat: 25.05124
     lng: 121.56168
@@ -224,14 +208,6 @@ locations:
     visitDate: "1/2"
     link: "https://www.google.com/maps/dir/?api=1&origin=York+Hotel+Taipei&destination=Mikkeller+Bar+Taipei&travelmode=walking"
     note: "난징시루 241번지. 디화제·닝샤에서 저녁 먹는 날 들를 크래프트 맥주 바."
-  - name: "BR Whisky · 반차오 재고 확인 후"
-    lat: 25.0181396
-    lng: 121.4643332
-    type: shopping
-    order: 15
-    visitDate: "1/2"
-    link: "https://maps.app.goo.gl/fBpuwTPtizUgNyp77"
-    note: "원화루 1단 253번지. 솔리스트 마데이라 온라인 품절 표시. 매장 재고가 확인될 때 방문."
   - name: "용산사"
     lat: 25.0372
     lng: 121.4999
@@ -386,7 +362,7 @@ timeline
 | 시간 | 동선 |
 |---|---|
 | 10:00∼12:00 | 요크 근처에서 늦은 아침. 타이베이역에서 MRT 레드라인을 타고 타이베이 101/세계무역센터역으로 간다 |
-| 12:00∼15:30 | 101에서 점심 → 지하 1층 카발란에서 솔리스트 마데이라 재고 확인 → 카페에서 휴식 |
+| 12:00∼15:30 | 101에서 점심·실내 쇼핑 → 카페에서 휴식 |
 | 15:30∼17:30 | 신이 거리를 걷고 해 질 무렵 지상에서 101을 본다. 날씨가 맑으면 이 시간에 전망대를 선택한다 |
 | 17:30∼19:30 | 쑹산츠유궁 쪽으로 이동해 라오허 야시장 동쪽 입구에서 후추빵으로 저녁을 시작한다. 치아더에 들르면 야시장 도착을 늦춘다 |
 | 19:30 이후 | 쑹산역에서 MRT 그린라인으로 시먼역까지 간다. 한 잔 하고 싶으면 The 58 Bar에 들른 뒤 요크까지 걷는다. 바로 귀가할 때는 시먼역에서 블루라인으로 타이베이역까지 한 정거장이다 |
@@ -451,13 +427,12 @@ timeline
 - **The 58 Bar · 시먼딩** — 해외 여행자와 가볍게 이야기해 보고 싶을 때 첫 후보. 대만 크래프트 맥주를 한 잔 주문하고 카운터 자리가 있으면 앉아본다. 카이펑제 2단 58번지. 이지카드를 받는 곳으로 등록돼 있어 주문 전에 확인한다. [결제수단 안내](https://tw.openrice.com/en/taipei/r-taiwan-craft-beer-house-the-58-bar%E8%A5%BF%E9%96%80%E7%B2%BE%E9%87%80%E9%A4%90%E9%85%92%E9%A4%A8-wanhua-district-american-pizza-r434494) · [매장 소식](https://www.facebook.com/the58bar/) · [요크에서 도보 길찾기](https://www.google.com/maps/dir/?api=1&origin=York+Hotel+Taipei&destination=The+58+Bar+Taipei&travelmode=walking)
 - **Mikkeller Bar Taipei · 다다오청** — 디화제 쪽 작은 크래프트 맥주 바. 닝샤에서 저녁을 먹는 날에 잘 이어진다. 난징시루 241번지. [매장 공식 안내](https://www.mikkeller.com/locations/mikkeller-bar-taipei) · [요크에서 도보 길찾기](https://www.google.com/maps/dir/?api=1&origin=York+Hotel+Taipei&destination=Mikkeller+Bar+Taipei&travelmode=walking)
 
-쇼핑은 이동 범위를 넓혀도 된다. **1/2 타이베이 101 지하 1층**에서 솔리스트 마데이라와 매장 한정 싱글 캐스크를 먼저 확인한다. 반차오 BR Whisky는 마데이라가 온라인 품절로 표시돼 있으므로 **매장 재고가 확인될 때** 블루라인으로 들르는 후보로 둔다. [101 카발란](https://www.taipei-101.com.tw/en/food/content/6f45be4a-bc36-4b5b-a4c7-c286d5a9d082) · [반차오 BR Whisky](https://www.brwhisky.com/)
 
 ### 완자푸 구이린점 쇼핑과 관광객 세금 환급
 
 **1/3 보피랴오 다음, 시먼딩 가는 길**에 옛 까르푸 구이린점에 들른다. 2026년 7월 이후 매장명은 **萬家福桂林店(완자푸 구이린점)**이고, 주소는 완화구 구이린루 1번지다. 달리치약 **好來牙膏(舊名黑人牙膏)**, 파맛 누가크래커 **蔥味牛軋餅**, 펑리수 **鳳梨酥**를 각각 소량으로 고른다. 이지카드 결제와 당일 재고는 계산 전에 확인한다. [구이린점 위치](https://www.google.com/maps/search/?api=1&query=萬家福桂林店) · [매장 안내](https://www.uni-prosperity.com.tw/)
 
-주류 코너에 **카발란 솔리스트(噶瑪蘭經典獨奏)**가 있으면 마데이라·현지 한정 여부와 용량을 확인한다. 해당 병의 재고·가격·환급 대상 여부는 미확인이다. 까르푸에서 받을 수 있는 건 **관광객 부가세 환급**이다. 같은 날 같은 지정 매장의 **환급 대상 상품 합계 NT$2,000 이상**이면 여권과 영수증을 제시해 당일 환급 또는 신청서를 요청한다. 예를 들어 NT$4,000 병이 환급 대상이면 수수료를 뺀 환급액은 약 **NT$152**, 실구매가는 약 **NT$3,848**이다. 한국 입국 주류 면세는 별도로 **총 2L 이하이면서 US$400 이하**다. 현지에서 뜯지 않고, 시내 구매 병은 위탁 짐으로 보낼 계획을 세운다. [대만 관광객 환급 규정](https://www.taxrefund.net.tw/ttr/info/8a8c512c53c2138e0153c216df0f000a?lang=en_US) · [한국 관세청](https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=829&mi=2837)
+까르푸에서 받을 수 있는 건 **관광객 부가세 환급**이다. 같은 날 같은 지정 매장의 **환급 대상 상품 합계 NT$2,000 이상**이면 여권과 영수증을 제시해 당일 환급 또는 신청서를 요청한다. 예를 들어 NT$4,000 병이 환급 대상이면 수수료를 뺀 환급액은 약 **NT$152**, 실구매가는 약 **NT$3,848**이다. 한국 입국 주류 면세는 별도로 **총 2L 이하이면서 US$400 이하**다. 현지에서 뜯지 않고, 시내 구매 병은 위탁 짐으로 보낼 계획을 세운다. [대만 관광객 환급 규정](https://www.taxrefund.net.tw/ttr/info/8a8c512c53c2138e0153c216df0f000a?lang=en_US) · [한국 관세청](https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=829&mi=2837)
 
 ## 대만 재방문 이벤트 당첨 · NT$5,000 수령
 

@@ -52,9 +52,6 @@ locations:
   "타이베이 메인역 공항 MRT A1":
     name: "Taipei Main Station Airport MRT A1"
     note: "Aim to take the Airport MRT from A1 by 22:00."
-  "카발란 타이베이 101 매장":
-    name: "Kavalan Taipei 101"
-    note: "Mall B1. Ask for Solist Madeira and store-exclusive casks."
   "치아더 · 쑹산 과자 쇼핑":
     name: "Chia Te Bakery · Songshan"
     note: "No. 88, Nanjing East Road Sec. 5. Small pineapple-cake box before Raohe."
@@ -64,9 +61,6 @@ locations:
   "Mikkeller Bar Taipei · 다다오청":
     name: "Mikkeller Bar Taipei · Dadaocheng"
     note: "No. 241, Nanjing West Road. Craft beer after Ningxia or Dihua Street."
-  "BR Whisky · 반차오 재고 확인 후":
-    name: "BR Whisky · Banqiao, check stock first"
-    note: "No. 253, Wenhua Road Sec. 1. Solist Madeira is listed as sold out online. Visit if the shop confirms stock."
   "화시제 · 완화 먹거리":
     name: "Huaxi Street · Wanhua lunch"
     note: "Lunch after Longshan Temple: Wang’s Broth or Yuan Fang Guabao."
@@ -75,7 +69,7 @@ locations:
     note: "Around Ximen Exit 6. Look for small packs of pineapple cakes and nougat crackers at EasyCard merchants."
   "완자푸 구이린점 · 옛 까르푸":
     name: "Uni-Prosperity Guilin · former Carrefour"
-    note: "No. 1 Guilin Road. Small packs of Darlie toothpaste, scallion nougat crackers and pineapple cakes; ask about Solist stock and tourist VAT refunds."
+    note: "No. 1 Guilin Road. Small packs of Darlie toothpaste, scallion nougat crackers and pineapple cakes; ask about tourist VAT refunds."
   "청주국제공항 · 국제선 도착":
     name: "Cheongju Airport · international arrivals"
     note: "ZE782 scheduled to land at 06:05. Walk to the rail station if outside arrivals around 06:40; otherwise check a taxi ETA to Osong. Terminal-area pin."
@@ -126,9 +120,6 @@ expenses:
     title: "Kuo-Kuang 1819 airport bus round trip"
     bookingSource: "Gmarket · HanaTour"
     note: "Gmarket quote for one round trip: KRW 10,000, or KRW 9,000 with the displayed coupon if eligible. Not purchased. Jan 1 arrival: T1 B1. Jan 3 return: Taipei Bus Station, 4F, platform 409."
-  "카발란 솔리스트 마데이라 700mL":
-    title: "Kavalan Solist shopping"
-    note: "Check for Solist Madeira 700 mL at Taipei 101 B1 on Jan 2. Taiwan retailer reference price: NT$4,000, about KRW 162,000."
   "이지카드 지원금 잔액":
     title: "EasyCard stored balance"
     note: "Previous balance estimate. Check the receipt after redemption before combining any amounts."
@@ -161,7 +152,7 @@ The outbound and return flights, hotels, tour and two booked trains in Korea com
 
 ## Food neighborhoods and a social night out
 
-Jan 3: after Longshan Temple, try Wang’s Broth or Yuan Fang Guabao in Huaxi Street, then walk via Bopiliao to Ximending. For a short walk back to York Hotel, try The 58 Bar in Ximending or Mikkeller Bar Taipei near Dihua Street. Check Solist stock at Taipei 101; Banqiao is also an option if stock is confirmed.
+Jan 3: after Longshan Temple, try Wang’s Broth or Yuan Fang Guabao in Huaxi Street, then walk via Bopiliao to Ximending. For a short walk back to York Hotel, try The 58 Bar in Ximending or Mikkeller Bar Taipei near Dihua Street. Use Taipei 101 for indoor shopping and the night view.
 
 ## New Year in the air and Monday commute
 
