@@ -70,6 +70,10 @@ The IT603 ticket is issued through AliExpress. The Agoda reservation has been up
 | Mon 3/1 | Check out and store luggage → Zhongshan and Chifeng Street → pick up luggage → airport | An evening break with either a cafe or a massage |
 | Tue 3/2 | ZE782 return to Cheongju | Arrive in the morning |
 
+## Annual leave and workday plan
+
+**Minimum: 1 day (Friday, Feb 26); more comfortable: 2 days (Feb 26 and Tuesday, Mar 2).** The 02:15 arrival makes Feb 26 a recovery day after the overnight flight. Monday, Mar 1 is a public holiday for the March 1st Movement. The return lands at Cheongju at 06:05 on Tuesday; commuting straight to work is possible only with tight airport-station, Osong, and Suseo transfers. Take Mar 2 off as an optional recovery day if you want a less rushed return.
+
 ## Itinerary Timeline
 
 ```mermaid

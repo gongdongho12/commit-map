@@ -142,6 +142,10 @@ expenses:
 
 CU: KRW 53,049. York: USD 83.26. TR873: KRW 128,054. Tour: KRW 8,615. The overlapping, refundable Twin Star Inn reservation cost KRW 352,821. Longshan Inn showed no rooms for Jan 1–3.
 
+## Annual leave and workday plan
+
+**Minimum: 0 annual-leave days; recommended: 1 day (Monday, Jan 4).** Work on Dec 31, then head straight to the airport for the 23:00 flight. Jan 1 is a public holiday and Jan 2–3 are the weekend. The 06:05 arrival in Cheongju can connect to the booked 06:54 train and 07:53 KTX for a 10:00 start, but immigration, baggage, and transfers leave little buffer. A no-leave commute is possible if everything runs on time; taking Jan 4 off is the more reliable recovery plan.
+
 ## Repeat visitor prize · NT$5,000 to collect
 
 I won the repeat visitor draw for this trip. Before departure, save the winner email and the ZE782 return ticket image and complete the [Taiwan Arrival Card](https://twac.immigration.gov.tw/). Within 24 hours of entering Taiwan, upload the ticket using the email link. Within 24 hours of verification, present the QR code and passport at a 7-ELEVEN to load the credit onto an EasyCard. The card balance is capped at NT$10,000. If it already holds more than NT$5,000, buy a new card for the credit. [Official redemption rules](https://5000.taiwan.net.tw/campaign_rules_en.html)

@@ -32,9 +32,13 @@ Book the hotel for **July 16 check-in through July 19 checkout (three nights)** 
 | Date | Plan |
 |---|---|
 | Fri, Jul 16 | TR873 departs Incheon at 23:00 |
-| Sat, Jul 17 | Arrive 00:35, sleep in, visit Pinjue whisky shop, then Kavalan Whisky Bar or The Pearl |
+| Sat, Jul 17 | Arrive 00:35, sleep in, visit Pinjue whisky shop, then a two-bar hop at Kavalan Whisky Bar and The Pearl |
 | Sun, Jul 18 | Day trip to Kavalan Distillery in Yilan |
 | Mon, Jul 19 | Check out, go to the airport, browse duty-free, TR872 departs at 18:10 |
+
+## Annual leave and workday plan
+
+**Minimum: 0 annual-leave days.** Work on Friday, July 16, then head to the airport for the 23:00 flight. July 17–19 form a public-holiday long weekend: the 2027 government calendar lists July 17 as Constitution Day and July 19 as its substitute holiday after Sunday, July 18. Leave work by about 18:00 to make the airport transfer. Confirm how your employer applies the holiday calendar. [Korea AeroSpace Administration: 2027 calendar](https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyBrfNo=431)
 
 ## Hotel and arrival
 
@@ -52,7 +56,7 @@ Keep the morning free for sleep after the overnight flight.
 | 13:00–16:00 | Rest indoors at the hotel |
 | 16:00–17:30 | Visit Pinjue, No. 63 Leli Rd. Its currently published Saturday hours end at 20:00 |
 | 17:30–19:00 | Dinner and a short rest |
-| From 19:00 | Kavalan Whisky Bar; add The Pearl only if reservations and energy allow |
+| From 19:00 | Kavalan Whisky Bar and The Pearl between 19:00–22:00; reduce to one bar if tired |
 
 Pinjue is a retail shop; no tasting is assumed. Check stock and 2027 hours before visiting. Kavalan Whisky Bar accepts bookings through its [official reservation page](https://inline.app/booking/kavalan/whiskybar). The Pearl currently lists an evening minimum spend and dress requirements, so check its [official page](https://www.okurataipei.com.tw/dining-detail/the-pearl/) before going.
 
