@@ -48,6 +48,40 @@ locations:
 | Dec 21 Mon | Nagoya sightseeing and shopping; optional Shooters or hotel happy hour. |
 | Dec 22 Tue | Checkout by 10:00 or earlier for the flight; Meitetsu to NGO and fly to Seoul. |
 
+## Nagoya: detailed two-night plan
+
+The booked route stays fixed: **Hamilton Hotel Blue, Dec 20–22, then Dec 22 Nagoya–Seoul**. Old Osaka, Wednesday-return and alternative-hotel comparisons have been removed. Times below are planning slots, not reserved train departures.
+
+| Dec 20 Sun | Plan |
+|---|---|
+| 05:30/06:50–08:30 | Bus arrival; ask hotel about early luggage storage, then breakfast and rest at an open station cafe. Early room, bath or breakfast access is not included by assumption. Use station lockers for bags if needed, never as refrigerated medicine storage. |
+| 08:30–09:15 | Travel via Hisaya-odori to Nagoyajo Station; allow for transfers and walking. |
+| 09:15–11:00 | Nagoya Castle: Honmaru Palace and grounds, JPY 1,000. The keep interior is closed. Skip this stop for rest if the night bus was tiring. |
+| 11:00–13:30 | Kishimen or miso-katsu lunch, then Sakae and Hisaya-odori Park. Oasis 21 rooftop is closed for renovation. |
+| 13:30–15:30 | Return, retrieve luggage, check in at 15:00, shower and unpack. |
+| 15:30–19:00 | Walk/transit to LIB SPACE, Sakae 3-7-22, for Chatterbox. Arrive by 16:00; official English/Japanese pages differ by 30 minutes. Registration pending, JPY 1,500. |
+| 19:00–22:00 | Dinner with people from the event or solo, hotel bath and early sleep. |
+
+| Dec 21 Mon | Plan |
+|---|---|
+| 07:30–08:30 | Hotel breakfast; leave the suitcase in the room for the consecutive stay. |
+| 09:00–11:30 | Osu Kannon, then shops as they open; free temple visit, store hours vary. |
+| 11:30–13:00 | Lunch and travel to Kintetsu Nagoya; buy the **JPY 4,170 category-B Nabana package** at the ticket counter. |
+| 13:00–14:15 | Train to Kintetsu Nagashima, then Mie Kotsu bus to Nabana no Sato. Allow 60–75 minutes including waits; check stopping patterns. The winter route is not the Kuwana bus. |
+| 14:15–15:45 | **Sato no Yu natural hot spring**, outdoor baths and sauna: JPY 1,300, towel set included, no reservation needed. |
+| 15:45–16:45 | Begonia Garden and park walk. |
+| 17:00–19:00 | Illuminations after dark, then dinner or souvenirs using the included JPY 1,000 park voucher once. Check the actual light-up time on arrival. |
+| 19:00–20:30 | Bus and Kintetsu back to Nagoya, then hotel. Check return services on arrival; avoid the last bus. |
+| 20:30–22:00 | Pack for the return flight and rest. Hotel happy hour and Shooters are omitted this evening. |
+
+The package includes return train, local bus, admission, Begonia Garden and JPY 1,000 park vouchers. **Package plus onsen: JPY 5,470 paid**, meals beyond the voucher and city transit extra. Do not subtract the voucher twice or buy a separate admission ticket. The park opens 10:00–21:00 on Dec 21. A simpler direct bus alternative leaves Meitetsu Bus Center 4F bay 22 at 13:50, arriving 14:25; return 19:45→20:25. Its JPY 2,600 return fare plus JPY 3,000 convenience-store admission and JPY 1,300 onsen totals **JPY 6,900**, JPY 1,430 more than the Kintetsu option. Direct buses are unreserved and can fill up.
+
+Dec 22: hotel → Meitetsu Nagoya → NGO → Seoul. Plan to leave the hotel **3.5 hours before departure**, aiming for the airport **2.5 hours before departure**, adjusted to the actual flight and first train. Checkout by 10:00 even for an afternoon flight; breakfast only if time allows. Flight time is pending, not the return route. The hotel service gallery lists breakfast 07:00–09:30; confirm at reception because a conflicting breakfast notice names another hotel. Bath 15:00–24:00/05:00–09:00. Happy-hour detail says 18:00–20:00 while a November notice says 17:00–20:00; it is not essential to this itinerary.
+
+Nagoya activities plus outer-city transport: castle 1,000 + exchange 1,500 + package/onsen 5,470 = **JPY 7,970**. Add planning allowances of JPY 4,500–7,000 for food/cafes and JPY 1,000–2,000 for city transport/lockers: **JPY 13,470–16,970**, excluding paid hotel, Tokyo bus, airport train, medicine, watch and other shopping.
+
+[Onsen](https://www.nagashima-onsen.co.jp/nabana/spa/index.html) · [Package](https://www.kintetsu.co.jp/senden/Railway/Ticket/nabana/) · [Direct bus](https://www.meitetsu-bus.co.jp/express/nagashimaonsen/) · [Castle](https://www.nagoyajo.city.nagoya.jp/info/) · [Oasis closure](https://www.city.nagoya.jp/houdou/3003942/3003949/3006140.html) · [Hotel breakfast](https://kuretake-inn.com/hotel/hamilton-hotel-blue/gallery/3).
+
 ## Transfers and hotels
 
 The preferred overnight bus candidate is **JX41, Dec 19 Yaesu basement A 23:40 → Dec 20 Nagoya Minami Sasashima Live 05:30, JPY 6,500 quoted**. It is not booked. JX11 at 23:30 → 06:50 was JPY 7,500. Allow for luggage limits and reconfirm the final fare. NGO ordinary-car train fare is JPY 980: **paid costs plus these transfers: KRW 489,328 + JPY 7,480**, excluding meals, shopping, lockers and other travel.
