@@ -1,72 +1,73 @@
 ---
 postSlug: "2026-12-18-tokyo-nagoya"
 lang: en
-title: "Tokyo and Nagoya in Six Days · Illuminations and Overnight Buses"
-excerpt: "TW247 and the Ueno hostel are paid. Compare overnight buses, budget stays, social events and a Wednesday return from Nagoya or via Osaka."
+title: "Tokyo and Nagoya in Five Days · Illuminations and Overnight Bus"
+excerpt: "Dec 22 return from Nagoya and Hamilton Hotel Blue for Dec 20–22 are booked. Paid total KRW 489,328; overnight bus and shopping payment plan."
 country: "Japan"
-tags: ["Tokyo", "Nagoya", "Overnight bus", "Illuminations", "Language exchange", "Wednesday return"]
+tags: ["Tokyo", "Nagoya", "Overnight bus", "Illuminations", "Tuesday return"]
 flights:
   TW247:
     note: "KRW 161,771 paid. Expected arrival at Narita T2. Check the Skyliner connection and late hostel check-in."
 expenses:
   "TW247 출국 항공권":
     title: "TW247 outbound flight"
-    note: "Paid. Return flight not booked."
+    note: "Paid; return from Nagoya on Dec 22 booked separately."
   "토마리야 우에노 1박":
     title: "One night at Tomariya Ueno"
     note: "Male dorm, Dec 18–19, paid. Late check-in costs another JPY 1,000 if accepted."
+  "나고야 출발 귀국 항공권":
+    title: "Nagoya return flight"
+    note: "Dec 22 Nagoya–Seoul paid. Flight number, times, arrival airport and baggage pending."
+  "해밀튼 호텔 블루 나고야 2박":
+    title: "Hamilton Hotel Blue, two nights"
+    note: "Dec 20–22 paid. Check-in 15:00, checkout 10:00. Early luggage storage pending."
+  "스카이라이너 + 도쿄 메트로 24시간권":
+    title: "Skyliner + Tokyo subway 24-hour ticket"
+    note: "Paid. Check voucher exchange and seat reservation. Start subway use on Dec 19 if permitted."
 locations:
   "도쿄역 (東京駅)":
     name: "Tokyo Station"
     note: "Representative Tokyo stop. Stay in Ueno, shop and see illuminations before the Dec 19 night bus from Yaesu basement A. This station pin is not the bus boarding point."
   "나고야역 (名古屋駅)":
     name: "Nagoya Station"
-    note: "Arrive Dec 20 morning. Compare accommodation near Nagoya Station, Fushimi or Sakae. Return Dec 23 directly or via Osaka; Sasashima Live bus stop is separate from the station."
+    note: "Arrive Dec 20; stay at Hamilton Hotel Blue until Dec 22, then fly home from NGO. Flight number and time pending. Sasashima Live is separate from the station."
+  "해밀튼 호텔 블루 (ハミルトンホテル-ブルー名駅南-)":
+    name: "Hamilton Hotel Blue – Meieki Minami"
+    note: "Dec 20–22, two nights, KRW 108,683 paid. Check-in 15:00, checkout 10:00; confirm early luggage storage."
 ---
 
-## Confirmed and provisional plans
+## Confirmed itinerary
 
-Travel dates are **December 18–23, 2026**, with a Wednesday return. TW247 ICN 19:45 → NRT 22:15 costs KRW 161,771, already paid. Tomariya Ueno male dorm, Dec 18–19, costs KRW 22,346, already paid. Total paid: **KRW 184,117**. Other tickets, stays and appointments remain unbooked. Prices below were checked on Dec 17 and can change.
+**December 18–22, 2026: five days.** TW247 ICN 19:45 → NRT 22:15: KRW 161,771. Tomariya Ueno, Dec 18–19: KRW 22,346. Dec 22 Nagoya–Seoul flight: KRW 173,528. Hamilton Hotel Blue, Dec 20–22: KRW 108,683. Skyliner + subway 24-hour ticket: KRW 23,000. **Total paid: KRW 489,328.** Return flight number, time, Seoul airport and baggage are pending; do not use the old Wednesday or Osaka comparison as the booked itinerary.
 
 | Date | Plan |
 |---|---|
-| Dec 18 | Leave work at 16:00, fly to Narita, take the Skyliner and reach Ueno before the hostel deadline. |
-| Dec 19 | Check out by 10:00. Optional clinic appointment, Seiko shopping, social event or illuminations. Overnight bus to Nagoya. |
-| Dec 20 | Arrive early, arrange luggage storage, check in after 15:00 and consider Chatterbox language exchange. |
-| Dec 21 | Nagoya sightseeing; Shooters is an optional evening stop. |
-| Dec 22 | Stay in Nagoya, take a daytime bus and stay in Osaka, or use the overnight Osaka bus. |
-| Dec 23 | Return to Korea from NGO or KIX. Airport choice remains open. |
+| Dec 18 Fri | Leave work at 16:00; TW247 to Narita, Skyliner to Ueno. Late check-in approval pending. |
+| Dec 19 Sat | Checkout by 10:00; optional clinic, Seiko shopping, Marunouchi illuminations, overnight bus to Nagoya. |
+| Dec 20 Sun | Early arrival, ask hotel about luggage storage; check-in at 15:00. Optional Chatterbox exchange. |
+| Dec 21 Mon | Nagoya sightseeing and shopping; optional Shooters or hotel happy hour. |
+| Dec 22 Tue | Checkout by 10:00 or earlier for the flight; Meitetsu to NGO and fly to Seoul. |
 
-## Late arrival and accommodation
+## Transfers and hotels
 
-Tomariya accepts check-in from 15:00–23:00. Prior approval allows arrival until midnight for **JPY 1,000 extra**; arrival after midnight is not accepted. An advance request was emailed, but acceptance is not confirmed. Weekday Skyliner departures from Narita T2/3 at 22:43 and 23:03 arrive at Keisei Ueno at 23:29 and 23:48. The final train plus walking may miss the deadline. [Keisei timetable](https://www.keisei.co.jp/keisei/tetudou/skyliner/jp/traffic/skyliner_timetable.php).
+The preferred overnight bus candidate is **JX41, Dec 19 Yaesu basement A 23:40 → Dec 20 Nagoya Minami Sasashima Live 05:30, JPY 6,500 quoted**. It is not booked. JX11 at 23:30 → 06:50 was JPY 7,500. Allow for luggage limits and reconfirm the final fare. NGO ordinary-car train fare is JPY 980: **paid costs plus these transfers: KRW 489,328 + JPY 7,480**, excluding meals, shopping, lockers and other travel.
 
-Nine Hours Narita Airport showed JPY 9,600 for Dec 18 as a backup, not reserved. Check-in runs 14:00–05:00 and checkout is 10:00; contact the property for arrival after midnight. The existing Ueno booking may not be refundable.
+Tomariya check-in is 15:00–23:00; advance approval allows midnight arrival for JPY 1,000 extra, never after midnight. An email request was sent; acceptance is unconfirmed. Skyliner 22:43 → 23:29 or last 23:03 → 23:48 plus walking may be tight. Check the paid voucher exchange and seat reservation rules. If the included pass is Tokyo Subway Ticket, it covers Metro and Toei, not JR/private railway legs to Kichijoji. Start it on Dec 19 where voucher conditions permit. [Subway ticket](https://www.tokyometro.jp/en/ticket/travel/index.html).
 
-For Nagoya, compare **Fushimi–Sakae for evening activities** with **Nagoya Station for airport and bus access**. Nine Hours Nagoya Station previously displayed JPY 6,900 for Dec 20–22 or JPY 10,700 for Dec 20–23, summing individual calendar prices. Check-in 15:00–05:00, checkout 11:00; capsules are unavailable during daily 11:00–15:00 cleaning even for consecutive stays. Towels, sleepwear and slippers are included; toothbrush JPY 100. Early-morning luggage storage needs confirmation, and checkout-day storage is unavailable under the general FAQ. [Official hotel](https://ninehours.co.jp/nagoya-station).
+[Hamilton Hotel Blue](https://kuretake-inn.com/hotel/hamilton-hotel-blue), 1-11-8 Meiekiminami: check-in 15:00, checkout 10:00, roughly 10–15 minutes or more from Nagoya Station with bags. Official free breakfast, happy hour 18:00–20:00, men's bath 15:00–24:00 and 05:00–09:00. Confirm breakfast time and booking plan. Before/after-stay luggage storage is listed, but 05:30 arrival acceptance and fees are unconfirmed. Early bath/room access is not assumed.
 
-## Buses and Wednesday return costs
+## Shopping and payments
 
-| Option | Quoted price and timing |
-|---|---|
-| Tokyo → Nagoya JX41, Dec 19 | JPY 6,500; Yaesu basement A 23:40 → Dec 20 Sasashima Live 05:30 |
-| Tokyo → Nagoya JX11, Dec 19 | JPY 7,500; 23:30 → Dec 20 06:50 |
-| NGO → ICN, Dec 23 | KRW 260,600; 10:55 → 13:05, displayed checked baggage 15 kg |
-| Nagoya → Namba JX161, Dec 22 service date | JPY 2,000; actual departure **Dec 23 at 00:30**, arrival 05:35 |
-| KIX → ICN, Dec 23, Parata | KRW 226,500; 11:45 → 13:45, displayed checked baggage 15 kg |
+For an ordinary personal Lotte Mastercard, the enrolled foreign-currency campaign gives **KRW 30,000/50,000/110,000 in Npay points at KRW 200,000/400,000/800,000 cumulative spend**, highest tier only. Reach KRW 800,000 with the watch or clinic; extra spend after that does not increase this reward. The separate premium-card JPY 2,000 offer excludes an ordinary Mastercard. [Lotte terms](https://m.lottecard.co.kr/app/LPBNFDA_V300.lc?evnBultSeq=11390).
 
-Including Tokyo bus, accommodation and Japanese airport access, direct NGO return totals **KRW 260,600 + JPY 18,180**. The overnight Osaka route totals **KRW 226,500 + JPY 16,370**, saving one hotel night but adding another night on a bus. Daytime Osaka travel plus an Osaka hotel totals KRW 226,500 + JPY 17,200 **plus that hotel**. Meals, lockers, shopping and Korean ground transport are excluded. [Bus search](https://willer-travel.com/ko/bus_search/aichi/nagoya/osaka/all/day_22/order_lowprice/) · [Wednesday flights](https://kr.trip.com/flights/showfarefirst?dcity=osa&acity=sel&ddate=2026-12-23&triptype=ow&class=y&quantity=1&locale=ko-KR&curr=KRW).
+The supplied official BicCamera screenshot says **UnionPay QR single payment JPY 20,000+ gets JPY 1,000 off**, not JPY 10,000 on one watch. Nationwide UnionPay is random up to 10%, monthly cumulative cap JPY 10,000. These UnionPay offers do not stack; the larger applicable discount takes priority. Separate Npay point campaigns may stack subject to their terms. Seiko is excluded from the checked tourist product coupon; that does not establish exclusion from the QR payment campaign.
 
-Meitetsu airport access costs JPY 980 in ordinary cars, JPY 1,430 with the special-car supplement. Namba–KIX airport express costs JPY 970; Umeda airport bus JPY 1,800. PP lounge access depends on the card and opening hours; it does not replace a late-arrival hotel.
+If the clinic accepts Npay Visa prepaid, compare watch on Lotte to secure the KRW 110,000 tier, clinic on Money Card and everyday spending on QR. The clinic FAQ says credit cards accepted, QR not accepted; prepaid acceptance needs confirmation. If clinic spending already earns the top Lotte tier, compare QR and Money Card for the watch instead. QR stamp tiers: KRW 200k/400k/700k/1.2m → 10k/30k/50k/100k points. Money Card offline tiers: KRW 500k/1m/1.5m/2m → 20k/50k/100k/150k points, plus eligible money-funded base 2%. Refund-adjusted spend determines thresholds. A watch below KRW 1m after tax refund may miss the Money Card KRW 50k tier. Enroll before eligible Npay spending; check existing spend and remaining rebates. [QR stamp](https://campaign2.naver.com/global/stamp/) · [Money Card](https://campaign.nbilly.pay.naver.com/moneycard_jpusvn).
 
-## Shopping, clinic research and social events
+## Clinic, social plans and entry information
 
-Seiko is excluded from the checked BicCamera extra-discount coupon. Do not assume tax-free plus another 7% discount. The post-November-2026 tax-free refund procedure requires departure customs confirmation. The watch model is undecided. [Coupon](https://livejapan.com/public/operation/coupon/biccamera/en.html) · [Tax-free process](https://www.biccamera.com/bc/c/super/okaimono/oshiharai/taxfree/).
+Kichijoji Mainichi lists 15 mg × four pens at JPY 46,200, or JPY 138,600 for twelve by multiplication. Prescription eligibility, stock and same-day quantity are unconfirmed; use the official appointment route. Ask the pharmacist about storage through the bus and hotel stay; ordinary lockers are unsuitable. Silk was excluded from the candidates based on user-reported issues, not a verified claim of medical misconduct. [Clinic price](https://kichijojiclinic.com/price/) · [Booking](https://kichijojiclinic.com/reserve_line/).
 
-Silk Clinic was removed from this trip’s candidates after user reports about changed price/quantity terms and a 5 mg stockout; those reports are not proof that 15 mg is currently unavailable. Kichijoji Mainichi Clinic lists **15 mg × 4 pens at JPY 46,200**, or **JPY 138,600 for 12 pens by multiplication**. Stock, medical eligibility, quantity and same-day collection on Dec 19 are unconfirmed. Use the [official appointment guide](https://kichijojiclinic.com/reserve_line/) and [price list](https://kichijojiclinic.com/price/). Confirm refrigerated transport through the bus trip and hotel stay with the pharmacist; ordinary luggage lockers are unsuitable.
+Chatterbox at LIB SPACE on Dec 20 is optional, JPY 1,500; confirm conflicting 16:00/16:30 start notices. Shooters on Dec 21 and Sick! Shibuya on Dec 19 are optional. Give shopping, illuminations and the bus enough time. No clinic, bus or event reservation has been made.
 
-For meeting people, prioritize **Chatterbox at LIB SPACE, Nagoya, Dec 20, JPY 1,500**. English/Japanese versions disagree on a 16:00 versus 16:30 start; confirm the registration notice. [Organizer](https://smallworldjpn.com/chatterbox-language-exchange/). Tokyo’s [Dec 19 community-center exchange](https://www.meetup.com/ja-jp/en-jp-language-exchange/events/317711224/) runs 15:30–17:30 for JPY 500 cash. [Sick! Shibuya](https://bar-sick.com/) is an optional 19:00 visit, charging men JPY 2,200 for the first hour on Saturdays and JPY 350 per additional ten minutes; confirm drinks separately.
-
-The [Dec 22 Umeda exchange](https://www.meetup.com/make-friends-kansai/events/nxhgbvyjcqbdc/) suits an Osaka overnight stay, not the bus arriving the following morning. Online participation JPY 650 plus a drink from JPY 480; confirm the conflicting 19:30/19:45 start. Yaesu large lockers charge JPY 800 **per six hours**, not per day; Tomariya luggage storage is JPY 200 under its own notice.
-
-[Detailed Korean planning record and sources](https://github.com/gongdongho12/commit-map/blob/contents/2026-12-tokyo-nagoya-plan.md).
+An existing valid TTP card is held. **The earlier six-day entry plan now needs review to five days, returning Dec 22, in TTP and Visit Japan Web.** Final entry declarations/QR completion are not independently confirmed.
