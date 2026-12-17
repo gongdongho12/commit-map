@@ -81,6 +81,18 @@ locations:
 
 [温泉](https://www.nagashima-onsen.co.jp/nabana/spa/index.html)・[近铁套票](https://www.kintetsu.co.jp/senden/Railway/Ticket/nabana/)・[直达巴士](https://www.meitetsu-bus.co.jp/express/nagashimaonsen/)・[名古屋城](https://www.nagoyajo.city.nagoya.jp/info/)・[Oasis关闭](https://www.city.nagoya.jp/houdou/3003942/3003949/3006140.html)。
 
+## 行李、温泉准备及岐阜一日游候选
+
+去程含托运行李，但为减少成田取行李等待，**符合规定时优先仅带随身行李**。Tway普通舱箱子加个人背包**总计10kg**，托运额度不能加给随身行李；各件尺寸和数量也需符合。打包目标约8kg，不是已称重结果，出门前一起称重。厚外套和鞋穿身上，减少备用鞋、大瓶洗漱品和不需要的电脑。充电宝随身，液体用100mL以内容器放入一个透明1L袋。返程会多药品、保冷用品和表盒，按实际航司另查托运额度。
+
+即使有TTP且不托运，也不能保证22:15落地赶22:43列车。Tomariya提前获准加付1,000日元仅可到午夜。[航司规定](https://www.twayairline.com/app/serviceInfo/contents/1148.html)。
+
+20日**酒店能接收就优先酒店寄存**，清晨受理和费用未确认，车站柜仅作大行李备用。21日连住房间留箱子。里之汤免费借小毛巾和浴巾，备洗发水、护发素、沐浴液及洗面用品；带替换内衣袜子、保湿品、湿物袋、手机电源、付款及门票、夜间保暖衣物即可，无需买毛巾或泳衣。[温泉官方](https://www.nagashima-onsen.co.jp/nabana/spa/index.html)。
+
+**岐阜目前只是候选，21日原名花之里安排保留**。选定后整天替换，酒店两晚及22日名古屋返程不变。重视温泉首推**下吕**，特急单程约1.5至1小时40分，指定席往返参考9,400日元，含餐饮入浴预算11,000至13,000日元。旧街景选**马笼**，中津川转巴士，含候车单程约1.5至2小时以上。近一些选**犬山**，属于邻近爱知县，名铁约25至30分钟。下吕不与名花之里塞同一天。
+
+岐阜城装修闭馆、金华山缆车12/1至28停运；郡上八幡城12/21至1/7关闭，所以21日不排这些城的核心游程。[下吕交通](https://locally.matcha-jp.com/jp/27573)・[马笼](https://www.japan-guide.com/e/e6079.html?aFROM=2155_6075)・[犬山](https://inuyama.gr.jp/access)・[岐阜施工](https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1031926.html)・[郡上八幡城](https://www.hachiman-castle.com/)。
+
 ## 交通与酒店
 
 首选夜巴候选为**19日JX41八重洲地下A23:40→20日南笹岛Live05:30，查询价6,500日元**，尚未订票。JX11为23:30→06:50，7,500日元。名铁普通车到机场980日元，因此目前已付费用加这两段为**489,328韩元＋7,480日元起**。餐饮、购物、寄存及其他交通另计。
