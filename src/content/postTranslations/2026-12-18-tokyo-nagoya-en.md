@@ -2,7 +2,7 @@
 postSlug: "2026-12-18-tokyo-nagoya"
 lang: en
 title: "Tokyo and Nagoya in Five Days · Illuminations and Overnight Bus"
-excerpt: "Dec 22 return from Nagoya and Hamilton Hotel Blue for Dec 20–22 are booked. Paid total KRW 489,328; overnight bus and shopping payment plan."
+excerpt: "Overnight bus to Nagoya, hotel luggage storage and a shower plus about two hours of sleep at Wellbe Sakae. Tax-free shopping at BicCamera and ABC-MART GRAND STAGE on the final day."
 country: "Japan"
 tags: ["Tokyo", "Nagoya", "Overnight bus", "Illuminations", "Tuesday return"]
 flights:
@@ -35,6 +35,19 @@ locations:
     name: "Hamilton Hotel Blue – Meieki Minami"
     note: "Dec 20–22, two nights, KRW 108,683 paid. Check-in 15:00, checkout 10:00; confirm early luggage storage."
 ---
+
+## Actual trip updates
+
+The traveler confirmed the following completed activities. These take precedence over the earlier proposed timetable below.
+
+| Segment | Confirmed actual activity |
+|---|---|
+| Travel to Nagoya | Took an overnight bus from Tokyo to Nagoya. Operator, bus number, times and paid fare are not supplied. |
+| Arrival luggage | Left luggage at the hotel. Storage time and fee are unknown; station-locker use is not claimed. |
+| Arrival rest | Showered and slept for about two hours at **Wellbe Sakae**. This does not establish a two-hour admission package; entry time and cost are unknown. |
+| Final day | Completed tax-free shopping at **BicCamera and ABC-MART GRAND STAGE**. Branches, items, amounts, payment methods and actual discounts/refund processing are unconfirmed. |
+
+The earlier Nagoya Castle morning visit, onsen options and exchange event are not marked as attended. KRW 489,328 remains the recorded total of previously supplied bookings, excluding the newly reported bus, Wellbe and shopping costs. The remaining time slots below are the pre-trip plan, not a completed travel log.
 
 ## Confirmed itinerary
 
