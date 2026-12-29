@@ -7,6 +7,7 @@ import { MapContainer } from '../../../components/map/MapContainer';
 import { buildClipPayloadPath } from '../../../lib/clipPayload';
 import { localizeFlightAirline, resolveFlightSchedule } from '../../../lib/flightSchedules';
 import { getTripMapLocations } from '../../../lib/tripMapLocations';
+import { getVisitDateDetail, groupByVisitDate } from '../../../lib/visitDateGroups';
 import { localizePostData } from '../../../lib/postTranslations';
 import { homeText, homePaths, homeLocales, HOME_LANGUAGES, type HomeLanguage } from '../../../lib/homeLanguages';
 import LanguagePreferenceRedirect from '../../../components/LanguagePreferenceRedirect.astro';
@@ -132,15 +133,9 @@ clipStudioUrl.searchParams.set('trip', postSlug);
 clipStudioUrl.searchParams.set('clip', 'GlobeRoute');
 clipStudioUrl.searchParams.set('payloadUrl', clipPayloadUrl);
 
-// visitDate별 그룹핑
-const groupedByDate = locations.reduce((acc, loc) => {
-  const date = loc.visitDate || text('날짜 미정', 'Date pending');
-  if (!acc[date]) acc[date] = [];
-  acc[date].push(loc);
-  return acc;
-}, {} as Record<string, typeof locations>);
-
-const dateGroups = Object.entries(groupedByDate);
+// visitDate별 그룹핑: 숙박 기간·날짜 조합은 첫 날짜 묶음에 합친다.
+const datePendingLabel = text('날짜 미정', 'Date pending');
+const dateGroups = groupByVisitDate(locations, datePendingLabel, post.data.date);
 
 const flights = (post.data.flights || []).map(flight => localizeFlightAirline(resolveFlightSchedule(flight), isTranslated ? 'en' : 'ko'));
 const normalizeFlightNo = (flightNo: string) => flightNo.replace(/[^a-zA-Z0-9]/g, '').toUpperCase();
@@ -408,7 +403,7 @@ const expenseTotals = Array.from(
 
     <section class="route-details" id="trip-locations">
       <h2>📍 <span class="lang-ko">방문 장소</span><span class="lang-en">{label("Visited Places")}</span></h2>
-      {dateGroups.map(([date, locs]) => {
+      {dateGroups.map(({ date, locations: locs }) => {
         return (
           <div class="date-group">
             <div class="date-header">
@@ -433,6 +428,9 @@ const expenseTotals = Array.from(
                         loc.name
                       )}
               </h3>
+              {getVisitDateDetail(loc.visitDate, datePendingLabel) && (
+                <p class="location-dates">📅 {getVisitDateDetail(loc.visitDate, datePendingLabel)}</p>
+              )}
               {loc.note && <p class="location-note">{loc.note}</p>}
             </div>
           </div>
@@ -1115,6 +1113,13 @@ const expenseTotals = Array.from(
   .location-title h3 {
     font-size: 1.25rem;
     margin-bottom: 0.25rem;
+  }
+
+  .location-dates {
+    margin: 0.25rem 0 0;
+    font-size: 0.8rem;
+    font-weight: 600;
+    opacity: 0.75;
   }
 
   .location-note {

@@ -136,9 +136,6 @@ expenses:
     bookingSource: "Klook"
     linkedLocation: "Kavalan Whisky Distillery"
     note: "Booked for one traveler. Departs 08:45 outside FamilyMart at Taipei Main Station East Gate 3 and returns to the station around 18:00. Shuttle tour without a guide. Lanyang admission NT$280, meals, and Kavalan tastings and purchases are separate. The 14:00 Korean-language distillery tour is booked separately; tour admission of NT$200 is paid on site."
-  "이지카드 지원금 잔액":
-    title: "EasyCard stored balance"
-    note: "Previous balance estimate. Check the receipt after redemption before combining any amounts."
   "청주공항역 → 오송 → 수서":
     title: "Cheongju Airport Station → Osong → Suseo"
     note: "Total paid for the 06:54 and 07:53 trains."
