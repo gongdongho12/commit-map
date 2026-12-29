@@ -119,11 +119,6 @@ expenses:
     bookingSource: "Trip.com"
     linkedLocation: "York Hotel"
     note: "Jan 1–3, single room with shared bathroom. USD 83.26 covers both nights, including tax and fees. KRW estimate uses the Nov 27 exchange rate."
-  "트윈스타 인 3박 · 중복 예약 취소":
-    title: "Twin Star Inn · overlapping 3-night reservation (cancelled)"
-    unit: " nights"
-    bookingSource: "Agoda"
-    note: "Dec 31–Jan 3, economy single, KRW 352,821 paid. Cancelled as a duplicate booking and excluded from the budget."
   "예류·스펀·지우펀 한국어 투어":
     title: "Yehliu, Shifen and Jiufen Korean-language tour"
     bookingSource: "Trip.com"
@@ -153,7 +148,7 @@ expenses:
 - Jan 3 | Leave luggage at York after checkout → Red Line to Dongmen for nougat crackers at Jia Bin Bakery (佳賓餅家) on Yongkang Street around 10:30 → Blue Line to Longshan Temple → Bopiliao → walk to Ximending → shop last at Uni-Prosperity Guilin (former Carrefour) around 17:00 and finish the tourist tax refund → repack at York and leave the luggage there → free evening until 22:00 → collect luggage → take bus 1819 from Taipei Bus Station around 22:30 using the return leg of the round-trip ticket.
 - Jan 4 | ZE782 Taoyuan 02:35 → Cheongju 06:05, published schedule; booked and paid.
 
-CU: KRW 53,049. York: USD 83.26. TR873: KRW 128,054. Jan 1 tour: KRW 8,615. Jan 2 Yilan tour: KRW 38,400. Bus 1819 round trip: KRW 9,400. The overlapping Twin Star Inn reservation (KRW 352,821) has been cancelled. Kavalan tour admission is NT$200 on site. Longshan Inn showed no rooms for Jan 1–3.
+CU: KRW 53,049. York: USD 83.26. TR873: KRW 128,054. Jan 1 tour: KRW 8,615. Jan 2 Yilan tour: KRW 38,400. Bus 1819 round trip: KRW 9,400. Kavalan tour admission is NT$200 on site. Longshan Inn showed no rooms for Jan 1–3.
 
 ## Annual leave and workday plan
 
