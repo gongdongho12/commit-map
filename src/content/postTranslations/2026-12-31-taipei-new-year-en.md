@@ -1,7 +1,7 @@
 ---
 postSlug: "2026-12-31-taipei-new-year"
-title: "Taipei New Year Trip · Yehliu, Shifen, Jiufen and Taipei 101"
-excerpt: "Taipei and the northeast coast with a New Year’s Day guided tour, two nights at York Hotel, and an overnight flight home."
+title: "Taipei New Year Trip · Yehliu, Shifen, Jiufen and a Yilan Kavalan Day Tour"
+excerpt: "A New Year’s Day tour of the northeast coast, a Jan 2 Yilan shuttle tour to Kavalan Distillery and Jiaoxi hot springs, two nights at York Hotel, and an overnight flight home."
 country: "Taiwan"
 tags: ["Taipei", "New Year", "2027", "3 nights", "Hotel comparison", "Repeat visitor prize", "Night markets"]
 flights:
@@ -15,7 +15,7 @@ flights:
 locations:
   "타오위안 국제공항 T1":
     name: "Taoyuan Airport Terminal 1"
-    note: "After immigration, upload the return ticket using the winner email. Redeem the credit at the T1 B1 7-ELEVEN before boarding bus 1819, or visit a branch near CU Hotel later that morning."
+    note: "After immigration, upload the return ticket using the winner email. Redeem the credit at the T1 B1 7-ELEVEN, exchange the booked round-trip voucher at the Kuo-Kuang counter and board bus 1819, or visit a branch near CU Hotel later that morning."
   "CU 호텔 타이베이":
     name: "CU Hotel Taipei"
     note: "Use the Dec 31 booking for after-midnight arrival. Check out by 11:00."
@@ -39,22 +39,34 @@ locations:
     note: "Stop order depends on the guide."
   "타이베이 101 · 신이 상권":
     name: "Taipei 101 · Xinyi District"
-    note: "Afternoon shopping and the night view."
+    note: "Optional night view after returning from the Yilan tour."
+  "타이베이역 동3문":
+    name: "Taipei Main Station East Gate 3"
+    note: "Yilan shuttle tour departs at 08:45. Find the Taiwan Monster sign outside FamilyMart and arrive by 08:30. Pin is approximate."
+  "란양동식물왕국":
+    name: "Lanyang Animal and Plant Kingdom"
+    note: "Scheduled 10:00 arrival, 1 hour 30 minutes. Adult admission NT$280 is separate. Pin is approximate."
+  "카발란 위스키 증류소":
+    name: "Kavalan Whisky Distillery"
+    note: "Scheduled 12:30 arrival, 2 hours. Korean-language tour booked for 14:00; check with the operator whether it overlaps the shuttle departure. Tasting, DIY blending (NT$1,800) and purchases are separate. Pin is approximate."
+  "자오시 온천 광장":
+    name: "Jiaoxi Hot Spring Plaza"
+    note: "Scheduled 15:00 arrival, 1 hour 30 minutes. Foot bath or hot spring and snacks; bring a towel. Pin is approximate."
   "라오허 야시장 · 쑹산츠유궁":
     name: "Raohe Night Market · Songshan Ciyou Temple"
-    note: "Aim for dinner around 18:00."
+    note: "Dinner around 19:00 after the tour returns to Taipei Main Station at 18:00; skip it if tired."
+  "지아빈 베이커리(佳賓餅家) · 융캉제":
+    name: "Jia Bin Bakery (佳賓餅家) · Yongkang Street"
+    note: "Nougat crackers around 10:30. Near MRT Dongmen at the top of Yongkang Street; coffee flavour is popular. Check opening hours and stock beforehand. Pin is approximate."
   "용산사":
     name: "Longshan Temple"
     note: "Visit after leaving luggage at the hotel."
   "시먼딩 · 아종면선":
     name: "Ximending · Ay-Chung Flour-Rice Noodle"
     note: "Walk via Bopiliao."
-  "타이베이 메인역 공항 MRT A1":
-    name: "Taipei Main Station Airport MRT A1"
-    note: "Aim to take the Airport MRT from A1 by 22:00."
-  "치아더 · 쑹산 과자 쇼핑":
-    name: "Chia Te Bakery · Songshan"
-    note: "No. 88, Nanjing East Road Sec. 5. Small pineapple-cake box before Raohe."
+  "타이베이 버스터미널 · 국광 1819":
+    name: "Taipei Bus Station · Kuo-Kuang 1819"
+    note: "Return leg of the round-trip ticket. 4F, platform 409; collect luggage at York at 22:00 and aim to leave around 22:30. Switch to the Airport MRT from A1 (NT$160, EasyCard) if traffic is heavy. Pin is approximate."
   "The 58 Bar · 시먼딩":
     name: "The 58 Bar · Ximending"
     note: "No. 58, Kaifeng Street Sec. 2. Walk back to York; check EasyCard before ordering. Pin is approximate."
@@ -107,19 +119,23 @@ expenses:
     bookingSource: "Trip.com"
     linkedLocation: "York Hotel"
     note: "Jan 1–3, single room with shared bathroom. USD 83.26 covers both nights, including tax and fees. KRW estimate uses the Nov 27 exchange rate."
-  "트윈스타 인 3박 · 중복 예약":
-    title: "Twin Star Inn · overlapping 3-night reservation"
+  "트윈스타 인 3박 · 중복 예약 취소":
+    title: "Twin Star Inn · overlapping 3-night reservation (cancelled)"
     unit: " nights"
     bookingSource: "Agoda"
-    note: "Dec 31–Jan 3, economy single, KRW 352,821 paid. Excluded from the CU and York budget. Free cancellation through Dec 27 at 23:59 Taiwan time."
+    note: "Dec 31–Jan 3, economy single, KRW 352,821 paid. Cancelled as a duplicate booking and excluded from the budget."
   "예류·스펀·지우펀 한국어 투어":
     title: "Yehliu, Shifen and Jiufen Korean-language tour"
     bookingSource: "Trip.com"
     note: "Paid for one traveler. Meet at 11:40 outside the South Gate 1 post office."
   "국광버스 1819 공항 왕복":
     title: "Kuo-Kuang 1819 airport bus round trip"
-    bookingSource: "Gmarket · HanaTour"
-    note: "Gmarket quote for one round trip: KRW 10,000, or KRW 9,000 with the displayed coupon if eligible. Not purchased. Jan 1 arrival: T1 B1. Jan 3 return: Taipei Bus Station, 4F, platform 409."
+    note: "Taoyuan Airport ↔ Taipei Main Station round-trip ticket booked for KRW 9,400. Exchange the voucher at the T1 B1 Kuo-Kuang counter on arrival on Jan 1 and use the return leg from Taipei Bus Station on Jan 3 night."
+  "이란 셔틀투어 A코스 · 란양동식물왕국·카발란·자오시":
+    title: "Yilan shuttle tour, Course A · Lanyang Animal Kingdom, Kavalan, Jiaoxi"
+    bookingSource: "Klook"
+    linkedLocation: "Kavalan Whisky Distillery"
+    note: "Booked for one traveler. Departs 08:45 outside FamilyMart at Taipei Main Station East Gate 3 and returns to the station around 18:00. Shuttle tour without a guide. Lanyang admission NT$280, meals, and Kavalan tastings and purchases are separate. The 14:00 Korean-language distillery tour is booked separately; tour admission of NT$200 is paid on site."
   "이지카드 지원금 잔액":
     title: "EasyCard stored balance"
     note: "Previous balance estimate. Check the receipt after redemption before combining any amounts."
@@ -134,13 +150,13 @@ expenses:
 ## Taipei New Year itinerary
 
 - Dec 31 | TR873 Incheon T1 → Taoyuan T1. Agoda booking: 23:00 → 00:45 the next day. The flight-status panel shows 22:55 → 00:35.
-- Jan 1 | After immigration, redeem the travel credit if the QR code is ready. Take bus 1819 to Taipei, then continue to CU Hotel on the Dec 31 booking. Check out by 11:00, leave luggage at York Hotel and meet at 11:40 outside the South Gate 1 post office.
+- Jan 1 | After immigration, redeem the travel credit if the QR code is ready. Exchange the booked round-trip voucher and take bus 1819 to Taipei, then continue to CU Hotel on the Dec 31 booking. Check out by 11:00, leave luggage at York Hotel and meet at 11:40 outside the South Gate 1 post office.
 - Jan 1 tour | Look for the red R Day Tour flag. Yehliu → Shifen Old Street → Shifen Waterfall → Jiufen, subject to the guide’s route. Scheduled end 20:40. York check-in closes at 23:00.
-- Jan 2 | Red Line from Taipei Main Station to Taipei 101/World Trade Center → Xinyi → Songshan Ciyou Temple and Raohe Night Market.
-- Jan 3 | Leave luggage at York after checkout → Blue Line to Longshan Temple → Bopiliao → walk to Ximending → collect luggage → take Airport MRT from A1 around 21:30–22:00.
+- Jan 2 | Yilan shuttle tour, Course A (Klook, KRW 38,400). Depart 08:45 from Taipei Main Station East Gate 3 → Lanyang Animal and Plant Kingdom 10:00 → Kavalan Whisky Distillery 12:30–14:30 with the separately booked 14:00 Korean-language tour → Jiaoxi Hot Spring Plaza 15:00 → back at Taipei Main Station around 18:00. Raohe Night Market is optional afterwards. Confirm with the operator whether the 14:00 tour overlaps the shuttle departure.
+- Jan 3 | Leave luggage at York after checkout → Red Line to Dongmen for nougat crackers at Jia Bin Bakery (佳賓餅家) on Yongkang Street around 10:30 → Blue Line to Longshan Temple → Bopiliao → walk to Ximending → shop last at Uni-Prosperity Guilin (former Carrefour) around 17:00 and finish the tourist tax refund → repack at York and leave the luggage there → free evening until 22:00 → collect luggage → take bus 1819 from Taipei Bus Station around 22:30 using the return leg of the round-trip ticket.
 - Jan 4 | ZE782 Taoyuan 02:35 → Cheongju 06:05, published schedule; booked and paid.
 
-CU: KRW 53,049. York: USD 83.26. TR873: KRW 128,054. Tour: KRW 8,615. The overlapping, refundable Twin Star Inn reservation cost KRW 352,821. Longshan Inn showed no rooms for Jan 1–3.
+CU: KRW 53,049. York: USD 83.26. TR873: KRW 128,054. Jan 1 tour: KRW 8,615. Jan 2 Yilan tour: KRW 38,400. Bus 1819 round trip: KRW 9,400. The overlapping Twin Star Inn reservation (KRW 352,821) has been cancelled. Kavalan tour admission is NT$200 on site. Longshan Inn showed no rooms for Jan 1–3.
 
 ## Annual leave and workday plan
 
@@ -152,17 +168,17 @@ I won the repeat visitor draw for this trip. Before departure, save the winner e
 
 ## Budget and net spending
 
-The outbound and return flights, hotels, tour and two booked trains in Korea come to about KRW 489,743, including the converted hotel price. The return flight ZE782 cost KRW 172,800. Check the EasyCard balance after collecting the NT$5,000 prize. The return Airport MRT fare is NT$160.
+The outbound and return flights, hotels, both tours, the bus 1819 round-trip ticket and two booked trains in Korea come to about KRW 537,543, including the converted hotel price. The return flight ZE782 cost KRW 172,800. Check the EasyCard balance after collecting the NT$5,000 prize. If traffic rules out the bus on the way back, the Airport MRT fare is NT$160.
 
 ## Food neighborhoods and a social night out
 
-Jan 3: after Longshan Temple, try Wang’s Broth or Yuan Fang Guabao in Huaxi Street, then walk via Bopiliao to Ximending. For a short walk back to York Hotel, try The 58 Bar in Ximending or Mikkeller Bar Taipei near Dihua Street. Use Taipei 101 for indoor shopping and the night view.
+Jan 3: after Longshan Temple, try Wang’s Broth or Yuan Fang Guabao in Huaxi Street, then walk via Bopiliao to Ximending. For a short walk back to York Hotel, try The 58 Bar in Ximending or Mikkeller Bar Taipei near Dihua Street. Buy one bottle of Solist at the Kavalan Distillery shop on Jan 2. Taipei 101 is an optional night view after the tour.
 
 ## New Year in the air and Monday commute
 
 Taipei 101 fireworks start at midnight local time (01:00 in Korea); TR873 is scheduled to land later, and an airborne view depends on the approach and conditions. On Jan 4, after the 06:05 scheduled arrival in Cheongju, the booked trains are the 06:54 to Osong (07:13) and the 07:53 to Suseo (08:41). The 40-minute transfer leaves time for a 10:00 start. If the airport train is missed, take a taxi to Osong if it can reach the station around 07:40. For souvenirs, buy one small box of pineapple cakes and one small pack of nougat crackers.
 
-On Jan 3 after Bopiliao, shop at Uni-Prosperity Guilin (former Carrefour). Tourist VAT refunds require at least NT$2,000 in eligible same-day purchases at one designated shop. At TPE T1 after security, check the Level 4 public showers and bring a quick-dry towel. The 24-hour Zone D Plaza Premium lounge accepts Priority Pass; ask about shower availability and charges. In Korea, a direct bus to Central City at 08:15 arrives around 09:35, with a further taxi or subway ride to work; use the Osong–Suseo rail option for a 10:00 start.
+On Jan 3, shop at Uni-Prosperity Guilin (former Carrefour) last, around 17:00 after Ximending, and pack liquids and toothpaste into the checked bag at York. Tourist VAT refunds require at least NT$2,000 in eligible same-day purchases at one designated shop. At TPE T1 after security, check the Level 4 public showers and bring a quick-dry towel. The 24-hour Zone D Plaza Premium lounge accepts Priority Pass; ask about shower availability and charges. In Korea, a direct bus to Central City at 08:15 arrives around 09:35, with a further taxi or subway ride to work; use the Osong–Suseo rail option for a 10:00 start.
 
 ## Cheongju Airport bus vs. rail
 
